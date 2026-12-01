@@ -182,11 +182,7 @@ metadata:
 {{- include "px-central.partOfLabel" . | nindent 4 }}
   annotations:
     "helm.sh/hook": pre-upgrade
-    {{- if .Values.isArgoCD }}
-    "helm.sh/hook-weight": "6"
-    {{- else }}
     "helm.sh/hook-weight": "5"
-    {{- end }}
     "helm.sh/resource-policy": keep
 spec:
   accessModes:
@@ -197,11 +193,28 @@ spec:
   {{- if .Values.persistentStorage.storageClassName }}
   storageClassName: {{ .Values.persistentStorage.storageClassName }}
   {{- end }}
+# Checks-only Job: runs the validations before pre-upgrade-data-pvc is created, so a rejected
+# upgrade leaves the existing volume and its dumps untouched. It needs no PVC.
+{{ include "px-central.preUpgradeJob" (dict "root" . "jobName" "pre-upgrade-validate" "weight" "3" "checksOnly" true) }}
+# Migration Job: creates the dumps and runs the upgrade steps once the PVC exists (weight 5).
+{{ include "px-central.preUpgradeJob" (dict "root" . "jobName" "pre-upgrade-check" "weight" "7" "checksOnly" false) }}
+{{- end }}
+
+{{- define "px-central.preUpgradeJob" -}}
+{{- $checksOnly := .checksOnly -}}
+{{- $jobName := .jobName -}}
+{{- $weight := .weight -}}
+{{- with .root -}}
+{{- $isOpenshiftCluster := or .Values.isOpenshift (.Capabilities.APIVersions.Has "apps.openshift.io/v1") -}}
+{{- $azureProxyEnabled := .Values.proxy.azureProxyEnabled | default false }}
+{{- $deployDedicatedMonitoringSystem := .Values.pxbackup.deployDedicatedMonitoringSystem }}
+{{- $pxBackupEnabled := .Values.pxbackup.enabled | default false }}
+{{- $minimumKubernetesVersion := "1.30.0" }}
 ---
 apiVersion: batch/v1
 kind: Job
 metadata:
-  name: pre-upgrade-check
+  name: {{ $jobName }}
   namespace: {{ .Release.Namespace }}
   labels:
     name: pxcentral-pre-upgrade-hook
@@ -209,7 +222,7 @@ metadata:
 {{- include "px-central.partOfLabel" . | nindent 4 }}
   annotations:
     "helm.sh/hook": pre-upgrade
-    "helm.sh/hook-weight": "6"
+    "helm.sh/hook-weight": {{ $weight | quote }}
     "helm.sh/hook-delete-policy": before-hook-creation,hook-succeeded,hook-completed
     "argocd.argoproj.io/hook-delete-policy": BeforeHookCreation
     meta.helm.sh/release-name: {{ .Release.Name }}
@@ -358,6 +371,11 @@ spec:
               value: {{ .Values.proxy.configSecretName | default "" | quote }}
             - name: IS_ARGOCD
               value: {{ .Values.isArgoCD | default false | quote }}
+          {{- if $checksOnly }}
+            # Validations only: stop before any change (the PVC does not exist yet).
+            - name: CHECKS_ONLY
+              value: "true"
+          {{- end }}
         {{- if eq $deployDedicatedMonitoringSystem true }}
             - name: DEDICATED_PROMETHEUS
               value: "true"
@@ -388,8 +406,12 @@ spec:
           {{- end }}
       volumes:
         - name: data-volume
+        {{- if $checksOnly }}
+          emptyDir: {}
+        {{- else }}
           persistentVolumeClaim:
             claimName: pre-upgrade-data-pvc
+        {{- end }}
         - name: monitoring-crs
           configMap:
             name: px-backup-monitoring-crs
@@ -414,4 +436,5 @@ spec:
       {{- toYaml . | nindent 8 }}
       {{- end }} 
   backoffLimit: 0
+{{- end }}
 {{- end }}
