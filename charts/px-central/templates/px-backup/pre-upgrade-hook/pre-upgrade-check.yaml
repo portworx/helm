@@ -1,8 +1,3 @@
-{{- $isOpenshiftCluster := or .Values.isOpenshift (.Capabilities.APIVersions.Has "apps.openshift.io/v1") -}}
-{{- $azureProxyEnabled := .Values.proxy.azureProxyEnabled | default false }}
-{{- $deployDedicatedMonitoringSystem := .Values.pxbackup.deployDedicatedMonitoringSystem }}
-{{- $pxBackupEnabled := .Values.pxbackup.enabled | default false }}
-{{- $minimumKubernetesVersion := "1.30.0"}}
 
 {{- if or .Release.IsUpgrade .Values.isUpgrade }}
 
