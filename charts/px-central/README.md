@@ -396,7 +396,7 @@ Parameter | Description | Default
 `images.pullSecrets` | Image pull secrets | `[]`
 `images.pullPolicy` | Image pull policy | `Always`
 `images.insecureRegistry` | Allow pulling from an insecure (HTTP) registry | `false`
-`images.mongodbImageMap.tags` | `mongodb` tags for the intermediate MongoDB upgrade steps (`mongodb5`, `mongodb6`, `mongodb7`, `mongodb8`) | see `values.yaml`
+`images.mongodbImageMap.tagOverrides.<mongodbN>` | Optional retag of one intermediate MongoDB upgrade step (`mongodb5`, `mongodb6`, `mongodb7`, `mongodb8`). Defaults live in `templates/_helpers.tpl` (`px.mongodbHopTags`); `mongodb8` follows `mongodbImage` | unset
 
 Images (`images.<key>`), with the name and default tag set by the chart:
 
@@ -410,7 +410,7 @@ Image (`images.<key>`) | Image name | Default tag | Module
 `keycloakInitContainerImage` | `busybox` | `1.35.0` | `pxCentral`
 `setupHookImage` | `pxcentral-onprem-hook-base` | `3.3.0-staging` | `pxCentral`
 `pxBackupImage` | `px-backup-base` | `3.3.0-staging` | `pxBackup`
-`mongodbImage` | `mongodb` | `8.0.20` | `pxBackup`
+`mongodbImage` | `mongodb` | `8.0.38` | `pxBackup`
 `telemetryEnvoyImage` | `edge-envoy` | `2.0.115` | `pxBackup`
 `telemetryRegistrationImage` | `ccm-go` | `1.4.54` | `pxBackup`
 `telemetryMetricsCollectorImage` | `realtime-metrics` | `1.0.38` | `pxBackup`

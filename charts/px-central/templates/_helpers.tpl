@@ -270,6 +270,25 @@ Usage: include "px.image" (dict "key" "<imageKey>" "root" .)
 {{- end -}}
 
 {{/*
+px.mongodbHopTags returns, as JSON, the MongoDB images the pre-upgrade hook steps through when it upgrades
+an older major (mongodb5..mongodb8), keyed mongodb<major>. This is the one place these tags live.
+mongodb5-7 are the last Bitnami images retagged for the hop (see README.md "Third-party images").
+The newest major always follows the mongodbImage catalog tag (including its tagOverride), so the hop to that
+major lands on the image the chart then deploys and never on an older patch. When MongoDB 9 ships, add
+"mongodb9" here (and to the hook's required-tags check) and keep it equal to the mongodbImage tag.
+An air-gapped or custom registry can retag a hop with images.mongodbImageMap.tagOverrides.<mongodbN>.
+*/}}
+{{- define "px.mongodbHopTags" -}}
+{{- $root := . -}}
+{{- $tags := dict "mongodb5" "5.0.24-debian-11-r20" "mongodb6" "6.0.13-debian-11-r21" "mongodb7" "7.0.15-debian-12-r2" "mongodb8" ((include "px.imageParts" (dict "key" "mongodbImage" "root" $root) | fromJson).tag) -}}
+{{- $over := dig "mongodbImageMap" "tagOverrides" (dict) $root.Values.images -}}
+{{- range $k := keys $tags -}}
+{{- if get $over $k -}}{{- $_ := set $tags $k (toString (get $over $k)) -}}{{- end -}}
+{{- end -}}
+{{- toJson $tags -}}
+{{- end -}}
+
+{{/*
 px.imagesJson renders the IMAGES payload for the preflight-check hook
 (pxcentral-hook utils.GetImageList): global registry/repo plus one fully-resolved
 {registry, repo, imageName, tag, module} entry per catalog image, so the hook
@@ -283,11 +302,7 @@ builds those refs from the resolved mongodbImage registry/repo/imageName plus ea
 {{- range $key, $img := include "px.imageCatalog" . | fromJson -}}
 {{- $_ := set $out $key (include "px.imageParts" (dict "key" $key "root" $root) | fromJson) -}}
 {{- end -}}
-{{- with .Values.images.mongodbImageMap -}}
-{{- if .tags -}}
-{{- $_ := set $out "mongodbImageMap" (dict "tags" .tags "module" (default "pxBackup" .module)) -}}
-{{- end -}}
-{{- end -}}
+{{- $_ := set $out "mongodbImageMap" (dict "tags" (include "px.mongodbHopTags" . | fromJson) "module" (default "pxBackup" (dig "mongodbImageMap" "module" "" .Values.images))) -}}
 {{- toJson $out -}}
 {{- end -}}
 

@@ -277,7 +277,7 @@ spec:
               value: root
             - name: MINIMUM_KUBERNETES_VERSION
               value: "{{ $minimumKubernetesVersion }}"
-            {{- if and .Values.images.mongodbImageMap .Values.images.mongodbImageMap.tags }}
+            {{- $mongodbHopTags := include "px.mongodbHopTags" . | fromJson }}
             - name: MONGODB_IMAGES
               value: >
                 {
@@ -285,13 +285,12 @@ spec:
                   "repo": "{{ (default .Values.images.mongodbImage.repo .Values.images.repo) }}",
                   "imageName": "mongodb",
                   "tags": {
-                    "mongodb5": "{{ .Values.images.mongodbImageMap.tags.mongodb5 }}",
-                    "mongodb6": "{{ .Values.images.mongodbImageMap.tags.mongodb6 }}",
-                    "mongodb7": "{{ .Values.images.mongodbImageMap.tags.mongodb7 }}",
-                    "mongodb8": "{{ .Values.images.mongodbImageMap.tags.mongodb8 }}"
+                    "mongodb5": "{{ $mongodbHopTags.mongodb5 }}",
+                    "mongodb6": "{{ $mongodbHopTags.mongodb6 }}",
+                    "mongodb7": "{{ $mongodbHopTags.mongodb7 }}",
+                    "mongodb8": "{{ $mongodbHopTags.mongodb8 }}"
                   }
                 }
-            {{- end }}
             {{- end }}
           {{- include "serviceMesh.env" . | nindent 12 }}
             - name: NAMESPACE
