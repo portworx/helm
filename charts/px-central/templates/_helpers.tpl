@@ -295,12 +295,28 @@ px.imagesJson renders the IMAGES payload for the preflight-check hook
 validates exactly the refs the workloads use.
 mongodbImageMap (intermediate MongoDB upgrade images) is passed through as {tags, module}; the hook
 builds those refs from the resolved mongodbImage registry/repo/imageName plus each tag.
+Telemetry images are left out unless the telemetry Deployment that runs them renders (same gates as
+templates/px-backup/telemetry/*-deployment.yaml), so an air-gapped mirror without them passes preflight
+when telemetry is off. The hook filters only by module, so the chart must drop them here.
 */}}
 {{- define "px.imagesJson" -}}
 {{- $root := . -}}
+{{- $telemetryEnabled := .Values.telemetry.enabled | default false -}}
+{{- $logsEnabled := and $telemetryEnabled (.Values.telemetry.logsCollector.enabled | default false) -}}
+{{- $skip := dict -}}
+{{- if not $telemetryEnabled -}}
+{{- $_ := set $skip "telemetryRegistrationImage" true -}}
+{{- $_ := set $skip "telemetryEnvoyImage" true -}}
+{{- end -}}
+{{- if not $logsEnabled -}}
+{{- $_ := set $skip "telemetryDataCollectorImage" true -}}
+{{- $_ := set $skip "telemetryLogUploadImage" true -}}
+{{- end -}}
 {{- $out := dict "registry" (default "" .Values.images.registry) "repo" (default "" .Values.images.repo) -}}
 {{- range $key, $img := include "px.imageCatalog" . | fromJson -}}
+{{- if not (hasKey $skip $key) -}}
 {{- $_ := set $out $key (include "px.imageParts" (dict "key" $key "root" $root) | fromJson) -}}
+{{- end -}}
 {{- end -}}
 {{- $_ := set $out "mongodbImageMap" (dict "tags" (include "px.mongodbHopTags" . | fromJson) "module" (default "pxBackup" (dig "mongodbImageMap" "module" "" .Values.images))) -}}
 {{- toJson $out -}}
