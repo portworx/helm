@@ -427,7 +427,7 @@ Image (`images.<key>`) | Image name | Default tag | Module
 Parameter | Description | Default
 --- | --- | ---
 `pxbackup.enabled` | Enabled PX-Backup | `false`
-`pxbackup.orgName` | PX-Backup organization name — **not a values input**; fixed to `default` in the chart (`PX_BACKUP_DEFAULT_ORG`) | `default`
+`pxbackup.orgName` | PX-Backup organization name. New installs must use `default`; upgrades keep the existing name | `default`
 `pxbackup.livenessProbeInitialDelay` | initialDelaySeconds for livenessProbe of PX-Backup pod | `1800`
 `pxbackup.federated` | Enable federated mode for PX-Backup | `false`
 `persistentStorage.mongodbVolumeSize` | mongodb volume size | `"64Gi"`
