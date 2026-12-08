@@ -260,6 +260,8 @@ spec:
               value: {{ .Values.proxy.configSecretName | default "" | quote }}
             - name: POSTGRES_USER
               value: {{ .Values.oidc.centralOIDC.keyCloakBackendUserName | quote }}
+            - name: ORG_NAME
+              value: {{ .Values.pxbackup.orgName | quote }}
         {{- if eq $deployDedicatedMonitoringSystem true }}
             - name: DEDICATED_PROMETHEUS
               value: "true"

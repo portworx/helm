@@ -217,7 +217,7 @@ spec:
             fieldRef:
               fieldPath: status.podIPs
         - name: PX_BACKUP_DEFAULT_ORG
-          value: "default"
+          value: {{ .Values.pxbackup.orgName | default "default" | quote }}
         {{- if .Values.telemetry.enabled }}
         - name: TELEMETRY_ENABLED
           value: "true"
