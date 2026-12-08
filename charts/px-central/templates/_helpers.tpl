@@ -295,14 +295,18 @@ px.imagesJson renders the IMAGES payload for the preflight-check hook
 validates exactly the refs the workloads use.
 mongodbImageMap (intermediate MongoDB upgrade images) is passed through as {tags, module}; the hook
 builds those refs from the resolved mongodbImage registry/repo/imageName plus each tag.
-Telemetry images are left out unless the telemetry Deployment that runs them renders (same gates as
-templates/px-backup/telemetry/*-deployment.yaml), so an air-gapped mirror without them passes preflight
-when telemetry is off. The hook filters only by module, so the chart must drop them here.
+Images of an optional component that is turned off are left out, so an air-gapped mirror without them
+passes preflight. The hook filters only by module, so the chart must drop them here. Gates match the
+templates that run the images:
+- telemetry: templates/px-backup/telemetry/*-deployment.yaml (telemetry.enabled, telemetry.logsCollector.enabled)
+- dedicated monitoring: pxcentral-prometheus.yaml and the Prometheus/Alertmanager CRs in
+  pxcentral-monitoring-crs.yaml (pxbackup.deployDedicatedMonitoringSystem)
 */}}
 {{- define "px.imagesJson" -}}
 {{- $root := . -}}
 {{- $telemetryEnabled := .Values.telemetry.enabled | default false -}}
 {{- $logsEnabled := and $telemetryEnabled (.Values.telemetry.logsCollector.enabled | default false) -}}
+{{- $dedicatedMonitoring := eq (toString .Values.pxbackup.deployDedicatedMonitoringSystem) "true" -}}
 {{- $skip := dict -}}
 {{- if not $telemetryEnabled -}}
 {{- $_ := set $skip "telemetryRegistrationImage" true -}}
@@ -311,6 +315,12 @@ when telemetry is off. The hook filters only by module, so the chart must drop t
 {{- if not $logsEnabled -}}
 {{- $_ := set $skip "telemetryDataCollectorImage" true -}}
 {{- $_ := set $skip "telemetryLogUploadImage" true -}}
+{{- end -}}
+{{- if not $dedicatedMonitoring -}}
+{{- $_ := set $skip "pxBackupPrometheusImage" true -}}
+{{- $_ := set $skip "pxBackupAlertmanagerImage" true -}}
+{{- $_ := set $skip "pxBackupPrometheusOperatorImage" true -}}
+{{- $_ := set $skip "pxBackupPrometheusConfigReloaderImage" true -}}
 {{- end -}}
 {{- $out := dict "registry" (default "" .Values.images.registry) "repo" (default "" .Values.images.repo) -}}
 {{- range $key, $img := include "px.imageCatalog" . | fromJson -}}
