@@ -2,6 +2,8 @@
 {{- $isOpenshiftCluster := or .Values.isOpenshift (.Capabilities.APIVersions.Has "apps.openshift.io/v1") -}}
 {{- $deployDedicatedMonitoringSystem := .Values.pxbackup.deployDedicatedMonitoringSystem }}
 {{- $azureProxyEnabled := .Values.proxy.azureProxyEnabled | default false }}
+{{- $extAM := include "px-central.externalAlertmanager" . | fromJson }}
+{{- $extAMRole := printf "pxcentral-post-install-hook-alertmanager-%s" .Release.Namespace | trunc 63 | trimSuffix "-" }}
 apiVersion: v1
 kind: ServiceAccount
 metadata:
@@ -74,6 +76,43 @@ roleRef:
   name: pxcentral-post-install-hook
   apiGroup: rbac.authorization.k8s.io
 ---
+{{- if $extAM.name }}
+# Lets the hook raise spec.retention on the external Alertmanager (PB-18716).
+# Scoped to that single object.
+kind: Role
+apiVersion: rbac.authorization.k8s.io/v1
+metadata:
+  name: {{ $extAMRole }}
+  namespace: {{ $extAM.namespace }}
+  labels:
+    name: pxcentral-post-install-hook
+    app.kubernetes.io/component: pxcentral-post-install-hook
+{{- include "px-central.labels" . | nindent 4 }}
+rules:
+  - apiGroups: ["monitoring.coreos.com"]
+    resources: ["alertmanagers"]
+    resourceNames: [{{ $extAM.name | quote }}]
+    verbs: ["get", "patch"]
+---
+kind: RoleBinding
+apiVersion: rbac.authorization.k8s.io/v1
+metadata:
+  name: {{ $extAMRole }}
+  namespace: {{ $extAM.namespace }}
+  labels:
+    name: pxcentral-post-install-hook
+    app.kubernetes.io/component: pxcentral-post-install-hook
+{{- include "px-central.labels" . | nindent 4 }}
+subjects:
+  - kind: ServiceAccount
+    name: pxcentral-post-install-hook
+    namespace: {{ .Release.Namespace }}
+roleRef:
+  kind: Role
+  name: {{ $extAMRole }}
+  apiGroup: rbac.authorization.k8s.io
+---
+{{- end }}
 apiVersion: batch/v1
 kind: Job
 metadata:
@@ -159,6 +198,14 @@ spec:
       {{- if .Values.pxbackup.federated }}
           - name: PX_BACKUP_FEDERATED
             value: "true"
+      {{- end }}
+      {{- if $extAM.name }}
+          - name: EXTERNAL_ALERTMANAGER_NAMESPACE
+            value: {{ $extAM.namespace | quote }}
+          - name: EXTERNAL_ALERTMANAGER_NAME
+            value: {{ $extAM.name | quote }}
+          - name: EXTERNAL_ALERTMANAGER_RETENTION
+            value: {{ .Values.pxbackup.alertmanager.retention | quote }}
       {{- end }}
         command: ["/pxcentral-hook/bin/pxcentral-hook"]
         args: ["--hook=post-install"]

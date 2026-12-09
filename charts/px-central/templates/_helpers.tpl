@@ -68,8 +68,8 @@ app.kubernetes.io/instance: {{ .Release.Name }}
   {{- $default = printf "%s%s.%s," $default "px-backup" .Release.Namespace }}
 {{- end }}
 {{- if not .Values.pxbackup.deployDedicatedMonitoringSystem }}
-{{- $promHostname := regexReplaceAll "[/:].*" (trimPrefix "https://" (trimPrefix "http://" .Values.pxbackup.prometheusEndpoint)) "" -}}
-{{- $amHostname := regexReplaceAll "[/:].*" (trimPrefix "https://" (trimPrefix "http://" .Values.pxbackup.alertmanagerEndpoint)) "" -}}
+{{- $promHostname := include "px-central.endpointHost" .Values.pxbackup.prometheusEndpoint -}}
+{{- $amHostname := include "px-central.endpointHost" .Values.pxbackup.alertmanagerEndpoint -}}
   {{- $default = printf "%s%s,%s," $default $promHostname $amHostname }}
 {{- end }}
 {{- printf "%s%s" $default .Values.proxy.httpProxy.noProxy }}
@@ -360,4 +360,40 @@ Skipped when that Deployment cannot be looked up: fresh install, helm template, 
 {{- end -}}
 {{- end -}}
 {{- end -}}
+{{- end -}}
+
+{{/*
+Host part of an endpoint URL: drops the scheme, user info, port and path.
+*/}}
+{{- define "px-central.endpointHost" -}}
+{{- $s := regexReplaceAll "^[A-Za-z][A-Za-z0-9+.-]*://" (. | default "" | toString) "" -}}
+{{- regexReplaceAll "[/:].*" (regexReplaceAll "^[^@/]*@" $s "") "" -}}
+{{- end -}}
+
+{{/*
+External prometheus-operator Alertmanager whose spec.retention the post-install
+hook raises to .Values.pxbackup.alertmanager.retention (PB-18716). Returns JSON
+{"namespace","name"}; both are empty when nothing should be patched. Rancher
+Monitoring is detected from the alertmanagerEndpoint host
+(<svc>.cattle-monitoring-system[...]); any other Alertmanager needs
+externalAlertmanager.name and .namespace. Skipped when the namespace does not
+exist, so a typo cannot fail the release (lookup is empty under helm template).
+*/}}
+{{- define "px-central.externalAlertmanager" -}}
+{{- $ext := .Values.pxbackup.externalAlertmanager | default dict -}}
+{{- $am := dict "namespace" "" "name" "" -}}
+{{- if and .Values.pxbackup.enabled (not .Values.pxbackup.deployDedicatedMonitoringSystem) (ne (toString $ext.patchRetention) "false") -}}
+{{- $name := $ext.name | default "" -}}
+{{- $ns := $ext.namespace | default "" -}}
+{{- $hostParts := splitList "." (lower (include "px-central.endpointHost" .Values.pxbackup.alertmanagerEndpoint)) -}}
+{{- if and (gt (len $hostParts) 1) (eq (index $hostParts 1) "cattle-monitoring-system") -}}
+{{- $name = $name | default "rancher-monitoring-alertmanager" -}}
+{{- $ns = $ns | default "cattle-monitoring-system" -}}
+{{- end -}}
+{{- if and $name $ns (lookup "v1" "Namespace" "" $ns) -}}
+{{- $_ := set $am "namespace" $ns -}}
+{{- $_ := set $am "name" $name -}}
+{{- end -}}
+{{- end -}}
+{{- toJson $am -}}
 {{- end -}}

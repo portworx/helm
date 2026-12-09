@@ -114,6 +114,19 @@ pxbackup:
   alertmanagerEndpoint: ""
   prometheusSecretName: ""
   alertmanagerSecretName: ""
+  # When deployDedicatedMonitoringSystem=false, PX-Backup raises the external
+  # prometheus-operator Alertmanager CR's spec.retention to at least
+  # pxbackup.alertmanager.retention, so already-notified alerts are not
+  # re-sent once the notification log expires. Rancher Monitoring
+  # (cattle-monitoring-system) is detected from alertmanagerEndpoint; for any
+  # other Alertmanager set name and namespace. Retention is never shortened.
+  # The chart adds a Role in that namespace allowing get/patch on that one
+  # Alertmanager; it is skipped if the namespace does not exist. Uninstall
+  # removes the Role but leaves the raised retention in place.
+  externalAlertmanager:
+    patchRetention: true
+    name: ""
+    namespace: ""
   usePxBackupEmailAlertTemplate: true
   monitorBLHealthFrequency: 210m
   enableMonitorBLHealth: false
