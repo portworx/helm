@@ -221,9 +221,9 @@ on their own release cadence; entries without a tag are PX-owned and built at th
     "pxBackupAlertmanagerImage"             (dict "name" "alertmanager"               "tag" "v0.35.1"    "module" "pxBackup")
     "pxBackupPrometheusOperatorImage"       (dict "name" "prometheus-operator"        "tag" "v0.95.2"    "module" "pxBackup")
     "pxBackupPrometheusConfigReloaderImage" (dict "name" "prometheus-config-reloader" "tag" "v0.95.2"    "module" "pxBackup")
-    "telemetryEnvoyImage"                   (dict "name" "edge-envoy"                 "tag" "2.0.156"    "module" "pxBackup")
-    "telemetryRegistrationImage"            (dict "name" "ccm-go"                     "tag" "1.4.82"     "module" "pxBackup")
-    "telemetryLogUploadImage"               (dict "name" "log-upload"                 "tag" "1.1.181"    "module" "pxBackup")
+    "telemetryEnvoyImage"                   (dict "name" "edge-envoy"                 "tag" "2.0.167"    "module" "pxBackup")
+    "telemetryRegistrationImage"            (dict "name" "ccm-go"                     "tag" "1.4.93"     "module" "pxBackup")
+    "telemetryLogUploadImage"               (dict "name" "log-upload"                 "tag" "1.2.14"     "module" "pxBackup")
 -}}
 {{- toJson $images -}}
 {{- end -}}
