@@ -47,12 +47,9 @@ PVC "pre-upgrade-data-pvc" is created in {{ .Release.Namespace }} with database 
 External Alertmanager Retention:
 --------------------------------------------------
 {{- if $extAM.name }}
-The post-install job raises spec.retention of Alertmanager "{{ $extAM.namespace }}/{{ $extAM.name }}" to {{ $retention }}
-(it never lowers it). If it cannot, its log shows "ACTION REQUIRED" with the exact kubectl command to run.
+The post-install job raises retention of Alertmanager "{{ $extAM.namespace }}/{{ $extAM.name }}" to {{ $retention }} if it is lower.
 {{- if eq $extAM.namespace "cattle-monitoring-system" }}
-
-Upgrading Rancher Monitoring resets this value. To keep it, also set
-alertmanager.alertmanagerSpec.retention={{ $retention }} in the rancher-monitoring chart values.
+Upgrading Rancher Monitoring resets it; to keep it, set alertmanager.alertmanagerSpec.retention={{ $retention }} in the rancher-monitoring chart values.
 {{- end }}
 {{- else }}
 {{ printf "\033[33mWARNING: set the external Alertmanager's retention to at least %s, otherwise PX-Backup alert emails are re-sent every time the Alertmanager notification log expires. To let this chart do it, set pxbackup.externalAlertmanager.name and .namespace with patchRetention=true.\033[0m" $retention }}
