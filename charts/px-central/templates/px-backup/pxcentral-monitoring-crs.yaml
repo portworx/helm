@@ -753,6 +753,34 @@ spec:
         severity: critical
         user_id: "{{`{{ $labels.user_id }}`}}"
 
+    - alert: ResourceDriftedOutOfRule
+      annotations:
+        description: >-
+          {{`The {{ $labels.kind }} "{{ $labels.resource }}" on cluster "{{ $labels.cluster }}"
+          no longer matches the {{ $labels.rule_kind }} "{{ $labels.rule }}" that claimed it.
+          It keeps its existing destination and its backups continue, but the rule will not act
+          on it again. Reason: {{ $labels.reason }}. Protection state moved from
+          {{ $labels.pre_state }} to {{ $labels.post_state }}. Re-label the resource so it
+          matches the rule again, or give it a destination explicitly.`}}
+        summary: {{`{{ $labels.kind }} "{{ $labels.resource }}" has drifted out of rule "{{ $labels.rule }}"`}}
+      expr: pxbackup_rc_drift{outcome="DepartedScopeAssignmentRetained"} > 0
+      for: 1m
+      labels:
+        severity: warning
+
+    - alert: ResourceHasNoPlacement
+      annotations:
+        description: >-
+          {{`The {{ $labels.kind }} "{{ $labels.resource }}" on cluster "{{ $labels.cluster }}"
+          could not be bound by the {{ $labels.rule_kind }} "{{ $labels.rule }}" because it has
+          no placement, so there is nowhere to write its backups. Reason: {{ $labels.reason }}.
+          Apply a Placement Rule that covers it, or give it a destination explicitly.`}}
+        summary: {{`{{ $labels.kind }} "{{ $labels.resource }}" has no placement and cannot be backed up`}}
+      expr: pxbackup_rc_drift{outcome="FailedNoPlacement"} > 0
+      for: 1m
+      labels:
+        severity: critical
+
   - name: cluster_discovery_rules
     rules:
     - alert: ClusterDiscoveryConfigFailed
