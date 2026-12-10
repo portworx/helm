@@ -371,13 +371,8 @@ Host part of an endpoint URL: drops the scheme, user info, port and path.
 {{- end -}}
 
 {{/*
-External prometheus-operator Alertmanager whose spec.retention the post-install
-hook raises to .Values.pxbackup.alertmanager.retention (PB-18716). Returns JSON
-{"namespace","name"}; both are empty when nothing should be patched. Rancher
-Monitoring is detected from the alertmanagerEndpoint host
-(<svc>.cattle-monitoring-system[...]); any other Alertmanager needs
-externalAlertmanager.name and .namespace. Skipped when the namespace does not
-exist, so a typo cannot fail the release (lookup is empty under helm template).
+External Alertmanager whose retention the post-install hook raises, as JSON
+{"namespace","name"}; empty when disabled or the namespace does not exist.
 */}}
 {{- define "px-central.externalAlertmanager" -}}
 {{- $ext := .Values.pxbackup.externalAlertmanager | default dict -}}
