@@ -212,7 +212,7 @@ on their own release cadence; entries without a tag are PX-owned and built at th
     "setupHookImage"                        (dict "name" "pxcentral-onprem-hook-base"            "module" "pxCentral")
     "keycloakLoginThemeImage"               (dict "name" "sb-keycloak-login-theme"               "module" "pxCentral")
     "keycloakBackendImage"                  (dict "name" "postgresql"                 "tag" "18.6"       "module" "pxCentral")
-    "keycloakFrontendImage"                 (dict "name" "keycloak"                   "tag" "26.8.2_v2"  "module" "pxCentral")
+    "keycloakFrontendImage"                 (dict "name" "keycloak"                   "tag" "26.8.1_v2"  "module" "pxCentral")
     "keycloakInitContainerImage"            (dict "name" "busybox"                    "tag" "1.38.0"     "module" "pxCentral")
     "pxBackupImage"                         (dict "name" "px-backup-base"                        "module" "pxBackup")
     "telemetryDataCollectorImage"           (dict "name" "px-backup-telemetry-collector-base"    "module" "pxBackup")
