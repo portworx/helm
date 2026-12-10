@@ -461,6 +461,8 @@ spec:
         - name: pxbackup-pre-flight-checker
           image: {{ include "px.image" (dict "key" "setupHookImage" "root" .) }}
           imagePullPolicy: {{ .Values.images.pullPolicy }}
+          securityContext:
+            readOnlyRootFilesystem: true
           command: [ "/pxcentral-hook/bin/pxcentral-hook" ]
           args: [ "--hook=preflight-check" ]
           env:
