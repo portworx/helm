@@ -18,7 +18,7 @@ modules:
     nfsExecutor: "docker.io/portworx/nfsexecutor:3.3.0-staging"
     filesystemCtl: "docker.io/portworx/filesystemctl:3.3.0-staging"
     pxBackupPrometheusImage: "docker.io/portworx/prometheus:v3.16.0"
-    pxBackupAlertmanagerImage: "docker.io/portworx/alertmanager:v0.35.0"
+    pxBackupAlertmanagerImage: "docker.io/portworx/alertmanager:v0.35.1"
     pxBackupPrometheusOperatorImage: "docker.io/portworx/prometheus-operator:v0.95.2"
     pxBackupPrometheusConfigReloaderImage: "docker.io/portworx/prometheus-config-reloader:v0.95.2"
     telemetryEnvoyImage: "docker.io/portworx/edge-envoy:2.0.156"
