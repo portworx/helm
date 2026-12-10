@@ -18,6 +18,6 @@ docker.io/portworx/kopiaexecutor:3.3.0-staging
 docker.io/portworx/nfsexecutor:3.3.0-staging
 docker.io/portworx/filesystemctl:3.3.0-staging
 docker.io/portworx/prometheus:v3.16.0
-docker.io/portworx/alertmanager:v0.35.0
+docker.io/portworx/alertmanager:v0.35.1
 docker.io/portworx/prometheus-operator:v0.95.2
 docker.io/portworx/prometheus-config-reloader:v0.95.2
