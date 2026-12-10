@@ -114,6 +114,10 @@ pxbackup:
   alertmanagerEndpoint: ""
   prometheusSecretName: ""
   alertmanagerSecretName: ""
+  externalAlertmanager:
+    patchRetention: true
+    name: ""
+    namespace: ""
   usePxBackupEmailAlertTemplate: true
   monitorBLHealthFrequency: 210m
   enableMonitorBLHealth: false
