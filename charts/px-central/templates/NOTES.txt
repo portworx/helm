@@ -39,6 +39,22 @@ job logs for any warnings and act on the summary printed at the end of the logs:
 PVC "pre-upgrade-data-pvc" is created in {{ .Release.Namespace }} with database dumps for MongoDB(in case ".pxbackup.enabled" is set to true) and PostgreSQL (for Keycloak). Use it to restore the initial state in case of Upgrade failure, else delete it on success.
 
 {{- end}}
+{{- if and .Values.pxbackup.enabled (not .Values.pxbackup.deployDedicatedMonitoringSystem) }}
+{{- $extAM := include "px-central.externalAlertmanager" . | fromJson }}
+{{- $retention := .Values.pxbackup.alertmanager.retention }}
+
+--------------------------------------------------
+External Alertmanager Retention:
+--------------------------------------------------
+{{- if $extAM.name }}
+The post-install job raises retention of Alertmanager "{{ $extAM.namespace }}/{{ $extAM.name }}" to {{ $retention }} if it is lower.
+{{- if eq $extAM.namespace "cattle-monitoring-system" }}
+Upgrading Rancher Monitoring resets it; to keep it, set alertmanager.alertmanagerSpec.retention={{ $retention }} in the rancher-monitoring chart values.
+{{- end }}
+{{- else }}
+{{ printf "\033[33mWARNING: set the external Alertmanager's retention to at least %s, otherwise PX-Backup alert emails are re-sent every time the Alertmanager notification log expires. To let this chart do it, set pxbackup.externalAlertmanager.name and .namespace with patchRetention=true.\033[0m" $retention }}
+{{- end }}
+{{- end }}
 {{- if eq .Values.pxbackup.skipValidations true }}
 {{ printf "\n\033[31mWARNING: px-backup validations are being skipped, since skipValidations flag is set to true.\033[0m\n" }}
 {{- else}}
