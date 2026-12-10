@@ -1649,9 +1649,9 @@ entries:
   px-central:
   - apiVersion: v1
     appVersion: 3.3.0-staging
-    created: "2026-12-10T08:10:39.034868798Z"
+    created: "2026-12-10T08:15:04.11749411Z"
     description: A Helm chart for installing PX-Central on Kubernetes and Openshift
-    digest: 7cd3bb9eda8d97d16b43e126e25cbc7b8b5696e3d40f17ea8c6d9fbc171ebf5d
+    digest: 8bb4060f4605e7d837a05f34052522b6abafaf045b13aa65982f395271dbb6a1
     home: https://portworx.com/
     icon: https://raw.githubusercontent.com/portworx/helm/master/doc/media/px-logo.png
     keywords:
@@ -2817,4 +2817,4 @@ entries:
     urls:
     - https://raw.githubusercontent.com/portworx/helm/master/stable/px-observability-ui-1.0.0-ea.tgz
     version: 1.0.0-ea
-generated: "2026-12-10T08:10:38.670195212Z"
+generated: "2026-12-10T08:15:03.566692664Z"
