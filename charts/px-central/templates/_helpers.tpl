@@ -356,7 +356,7 @@ Skipped when that Deployment cannot be looked up: fresh install, helm template, 
 {{- $runningCore := regexFind "[0-9]+\\.[0-9]+\\.[0-9]+" $running -}}
 {{- if $runningCore -}}
 {{- if semverCompare (printf "<%s" $runningCore) (regexFind "[0-9]+\\.[0-9]+\\.[0-9]+" .Chart.Version) -}}
-{{- fail (printf "Downgrade rejected: px-backup %s is running but this is the %s chart. Downgrades are not supported; use helm rollback to return to an earlier revision." $running .Chart.Version) -}}
+{{- fail (printf "Downgrade rejected: px-backup %s is running but this is the %s chart. Downgrades and rollbacks are not supported. Please contact support." $running .Chart.Version) -}}
 {{- end -}}
 {{- end -}}
 {{- end -}}
