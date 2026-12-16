@@ -277,8 +277,17 @@ platformAgent:                        # PX Platform Agent, supported on OpenShif
   ui:                                 # PX Observability UI that uses the PX Platform Agent.
     enabled:                          # When unset, the UI is disabled.
     image: ""                         # Overrides the PX Observability UI image resolved from the release manifest.
+  metricsProvider:                    # Prometheus-compatible provider that the PX Platform Agent queries for metrics. When unset, the agent uses the platform default.
+    type: ""                          # Type of the metrics provider. The only supported value is prometheus, which is also used when this is empty.
+    params: {}                        # Open ended key-value params for the provider, passed to the agent as they are. Example: url: http://px-stack-prometheus.portworx.svc:9090
+    prometheusRules: {}               # Open ended key-value params for the Prometheus rules created for the PX Platform Agent, passed to the agent as they are.
+  args:                               # Overrides the default PX Platform Agent arguments or adds new arguments. Example: log-level=1
+  env:                                # A list of Kubernetes like environment variables passed to the PX Platform Agent
+  # - name: MY_VAR
+  #   value: my-value
+  volumes:                            # Add volumes to the PX Platform Agent container. Refer the top level volumes for schema.
 
-internalKVDB: true                   # internal KVDB
+internalKVDB: true                  # internal KVDB
 kvdbDevice: none                      # specify a separate device to store KVDB data, only used when internalKVDB is set to true
 internalKvdbTls: true                 # Enable TLS for internal KVDB
 migrateToKvdbTls: false               # Enable migration to KVDB TLS, requires internalKvdbTls to be true
