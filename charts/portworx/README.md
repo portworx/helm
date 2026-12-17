@@ -75,7 +75,7 @@ The following tables lists the configurable parameters of the Portworx chart and
 
 | Parameter | Description | Default |
 | --- | --- | --- |
-| `imageVersion` | Version of the PX image | 3.7.2.1 |
+| `imageVersion` | Version of the PX image | 3.7.2.2 |
 | `pxOperatorImageVersion` | Version of the PX operator image | 26.5.1 |
 | `verboseOperatorLogs` | Enable verbose logging for the Portworx operator | true |
 | `openshiftInstall` | Installing on Openshift? | false |
