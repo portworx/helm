@@ -1,0 +1,25 @@
+platformAgent:
+  enabled: true
+  image: "portworx/platform-agent:1.0.0"
+  ui:
+    enabled: true
+    image: "portworx/observability-ui:1.0.0"
+  metricsProvider:
+    type: prometheus
+    params:
+      url: http://px-stack-prometheus.portworx.svc:9090
+      secretName: px-metrics-auth
+    prometheusRules:
+      apiGroup: monitoring.rhobs
+  args: "log-level=1;px-namespace=portworx"
+  env:
+  - name: MY_VAR
+    value: my-value
+  volumes:
+  - name: agent-cert
+    mountPath: /etc/agent-cert
+    secret:
+      secretName: agent-cert
+      items:
+      - key: tls.pem
+        path: tls.pem

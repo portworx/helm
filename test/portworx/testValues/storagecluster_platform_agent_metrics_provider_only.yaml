@@ -1,0 +1,4 @@
+platformAgent:
+  metricsProvider:
+    params:
+      url: http://px-stack-prometheus.portworx.svc:9090

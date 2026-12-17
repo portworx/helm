@@ -795,7 +795,9 @@ spec:
 
   {{- $pa := .Values.platformAgent }}
   {{- $paEnabled := or (eq $pa.enabled true) (eq $pa.enabled false) }}
-  {{- if or $paEnabled $pa.image }}
+  {{- $paProvider := $pa.metricsProvider | default dict }}
+  {{- $paProviderSet := or $paProvider.type $paProvider.params $paProvider.prometheusRules }}
+  {{- if or $paEnabled $pa.image $paProviderSet $pa.args $pa.env $pa.volumes }}
   platformAgent:
     {{- if $paEnabled }}
     enabled: {{ $pa.enabled }}
@@ -815,6 +817,36 @@ spec:
       image: {{ $pa.ui.image }}
       {{- end }}
     {{- end }}
+    {{- end }}
+    {{- if $paProviderSet }}
+    metricsProvider:
+      {{- if $paProvider.type }}
+      type: {{ $paProvider.type }}
+      {{- end }}
+      {{- with $paProvider.params }}
+      params:
+        {{- toYaml . | nindent 8 }}
+      {{- end }}
+      {{- with $paProvider.prometheusRules }}
+      prometheusRules:
+        {{- toYaml . | nindent 8 }}
+      {{- end }}
+    {{- end }}
+    {{- if $pa.args }}
+    args:
+    {{- $args := $pa.args | split ";" }}
+    {{- range $key, $val := $args }}
+    {{- $arg := $val | split "=" }}
+      {{ $arg._0 | trim }}: {{ $arg._1 | trim | quote -}}
+    {{- end }}
+    {{- end }}
+    {{- with $pa.env }}
+    env:
+      {{- toYaml . | nindent 4 }}
+    {{- end }}
+    {{- with $pa.volumes }}
+    volumes:
+      {{- toYaml . | nindent 4 }}
     {{- end }}
   {{- end }}
 

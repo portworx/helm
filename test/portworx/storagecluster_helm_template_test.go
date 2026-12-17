@@ -704,6 +704,20 @@ func TestStorageClusterHelmTemplate(t *testing.T) {
 				ValuesFiles: []string{"./testValues/storagecluster_platform_agent_unset_enabled.yaml"},
 			},
 		},
+		{
+			name:           "TestPlatformAgentMetricsProviderArgsEnvVolumes",
+			resultFileName: "storagecluster_platform_agent_metrics_provider.yaml",
+			helmOption: &helm.Options{
+				ValuesFiles: []string{"./testValues/storagecluster_platform_agent_metrics_provider.yaml"},
+			},
+		},
+		{
+			name:           "TestPlatformAgentMetricsProviderWithoutEnabled",
+			resultFileName: "storagecluster_platform_agent_metrics_provider_only.yaml",
+			helmOption: &helm.Options{
+				ValuesFiles: []string{"./testValues/storagecluster_platform_agent_metrics_provider_only.yaml"},
+			},
+		},
 	}
 
 	for _, testCase := range testCases {

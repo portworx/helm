@@ -75,8 +75,8 @@ The following tables lists the configurable parameters of the Portworx chart and
 
 | Parameter | Description | Default |
 | --- | --- | --- |
-| `imageVersion` | Version of the PX image | 3.7.2 |
-| `pxOperatorImageVersion` | Version of the PX operator image | 26.5.0 |
+| `imageVersion` | Version of the PX image | 3.7.2.2 |
+| `pxOperatorImageVersion` | Version of the PX operator image | 26.5.1 |
 | `verboseOperatorLogs` | Enable verbose logging for the Portworx operator | true |
 | `openshiftInstall` | Installing on Openshift? | false |
 | `nonDisruptivek8sUpgrade` | Used to disable or enable smart and parallel kubetnetes node upgrades. By default, S&P upgrades are disabled. To enable them, set this to true | false |
@@ -179,6 +179,12 @@ The following tables lists the configurable parameters of the Portworx chart and
 | `platformAgent.image` | Overrides the PX Platform Agent image resolved from the release manifest | "" |
 | `platformAgent.ui.enabled` | Enables or disables the PX Observability UI that uses the PX Platform Agent. When unset, the UI is disabled | None |
 | `platformAgent.ui.image` | Overrides the PX Observability UI image resolved from the release manifest | "" |
+| `platformAgent.metricsProvider.type` | Type of the metrics provider that the PX Platform Agent queries. The only supported value is `prometheus`, which is also used when this is empty. `platformAgent.metricsProvider`, `args`, `env` and `volumes` are applied only while the PX Platform Agent is enabled | "" |
+| `platformAgent.metricsProvider.params` | Open ended key-value params for the metrics provider, passed to the PX Platform Agent as they are (example: `url`) | {} |
+| `platformAgent.metricsProvider.prometheusRules` | Open ended key-value params for the Prometheus rules created for the PX Platform Agent, passed to the agent as they are | {} |
+| `platformAgent.args` | Semicolon separated list to override or add PX Platform Agent arguments (example: `log-level=1`) | "" |
+| `platformAgent.env` | List of Kubernetes like environment variables passed to the PX Platform Agent | \[\] |
+| `platformAgent.volumes` | Volumes added to the PX Platform Agent container. Refer to the top level `volumes` for the schema | \[\] |
 | `taintBasedScheduling.enabled` | Enables taint-based scheduling for Portworx. Applies taints on Px nodes, adds tolerations to Portworx components, and enables Stork to add tolerations to application pods using Px backend | None |
 | `tolerations` | Specifies tolerations for scheduling Portworx pods. | \[\] |
 | `nodeAffinity` | Specifies node affinity rules for Portworx pods. | {} |
