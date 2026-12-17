@@ -416,10 +416,10 @@ Image (`images.<key>`) | Image name | Default tag | Module
 `telemetryMetricsCollectorImage` | `realtime-metrics` | `1.0.38` | `pxBackup`
 `telemetryDataCollectorImage` | `px-backup-telemetry-collector-base` | `3.3.0-staging` | `pxBackup`
 `telemetryLogUploadImage` | `log-upload` | `px-1.1.155` | `pxBackup`
-`pxBackupPrometheusImage` | `prometheus` | `v3.13.1` | `pxBackup`
+`pxBackupPrometheusImage` | `prometheus` | `v3.17.0` | `pxBackup`
 `pxBackupAlertmanagerImage` | `alertmanager` | `v0.33.0` | `pxBackup`
-`pxBackupPrometheusOperatorImage` | `prometheus-operator` | `v0.92.0` | `pxBackup`
-`pxBackupPrometheusConfigReloaderImage` | `prometheus-config-reloader` | `v0.92.0` | `pxBackup`
+`pxBackupPrometheusOperatorImage` | `prometheus-operator` | `v0.96.0` | `pxBackup`
+`pxBackupPrometheusConfigReloaderImage` | `prometheus-config-reloader` | `v0.96.0` | `pxBackup`
 
 
 ### PX-Backup parameters
