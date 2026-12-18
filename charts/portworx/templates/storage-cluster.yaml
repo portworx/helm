@@ -565,9 +565,9 @@ spec:
       {{- end }}
     {{- end }}
 
-    {{- if .Values.monitoring.telemetry.enabled }}
+    {{- if or (eq .Values.monitoring.telemetry.enabled true) (eq .Values.monitoring.telemetry.enabled false) }}
     telemetry:
-      enabled: true
+      enabled: {{ .Values.monitoring.telemetry.enabled }}
       {{- if or (eq .Values.monitoring.telemetry.metricsCollector.enabled true) (eq .Values.monitoring.telemetry.metricsCollector.enabled false) }}
       metricsCollector:
         enabled: {{ .Values.monitoring.telemetry.metricsCollector.enabled }}
