@@ -389,6 +389,8 @@ Key | Description
 `client-id` | External OIDC client ID
 `client-secret` | External OIDC client secret
 
+To rotate the credentials, update the Secret and run `helm upgrade`; the identity provider in Keycloak is updated to match.
+
 **Upgrading from a release that stored the values in the `pxcentral-admin-user` ConfigMap:** if the Secret does not exist, the pre-upgrade hook creates it from the ConfigMap values, and the new chart no longer renders them into the ConfigMap. If the Secret already exists, it is used and the ConfigMap values are ignored. The values `oidc.externalOIDC.endpoint`, `oidc.externalOIDC.clientID` and `oidc.externalOIDC.clientSecret` were removed. They are ignored, and the checks warn when they are still set.
 
 ### Image parameters
