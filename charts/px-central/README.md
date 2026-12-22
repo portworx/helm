@@ -366,14 +366,30 @@ Parameter | Description | Default
 `oidc.centralOIDC.clientId` | PX-Central OIDC client id | `pxcentral`
 `oidc.centralOIDC.updateAdminProfile` | Enable/Disable admin profile update action | `true`
 `oidc.externalOIDC` | Enable external OIDC provider | `""`
-`oidc.externalOIDC.enabled` | Enabled external OIDC provider | `false`
-`oidc.externalOIDC.clientID` | External OIDC client ID | `""`
-`oidc.externalOIDC.clientSecret` | External OIDC client secret | `""`
-`oidc.externalOIDC.endpoint` | External OIDC endpoint | `""`
+`oidc.externalOIDC.enabled` | Enabled external OIDC provider; the credentials are read from the `pxc-external-oidc-secret` Secret, see [External OIDC credentials](#external-oidc-credentials) | `false`
 `securityContext` | Security context for the pod | `{runAsUser: 1000, fsGroup: 1000, runAsNonRoot: true}`
 `service.pxCentralUIServiceType` | service type of PX-Central UI (`ClusterIP` or `LoadBalancer`) | `"LoadBalancer"`
 `service.pxCentralUIServiceAnnotations` | annotations for PX-Central UI service (use for internal/private LB annotations) | `"{}"`
 `service.pxCentralUILoadBalancerSourceRanges` | CIDR allow-list rendered as `spec.loadBalancerSourceRanges` when PX-Central UI is `LoadBalancer` (defense-in-depth) | `[]`
+
+### External OIDC credentials
+
+When `oidc.externalOIDC.enabled` is `true`, the endpoint, client ID and client secret of the external OIDC provider are read from the `pxc-external-oidc-secret` Secret in the release namespace. The chart does not create or manage this Secret. Create it before installing or upgrading; the pre-install and pre-upgrade checks fail if it is missing or incomplete:
+
+```
+kubectl create secret generic pxc-external-oidc-secret -n <namespace> \
+  --from-literal=endpoint=<oidc-endpoint> \
+  --from-literal=client-id=<client-id> \
+  --from-literal=client-secret=<client-secret>
+```
+
+Key | Description
+--- | -----------
+`endpoint` | External OIDC provider endpoint
+`client-id` | External OIDC client ID
+`client-secret` | External OIDC client secret
+
+**Upgrading from a release that stored the values in the `pxcentral-admin-user` ConfigMap:** if the Secret does not exist, the pre-upgrade hook creates it from the ConfigMap values, and the new chart no longer renders them into the ConfigMap. If the Secret already exists, it is used and the ConfigMap values are ignored. The values `oidc.externalOIDC.endpoint`, `oidc.externalOIDC.clientID` and `oidc.externalOIDC.clientSecret` were removed. They are ignored, and the checks warn when they are still set.
 
 ### Image parameters
 

@@ -12,9 +12,6 @@ data:
   CENTRAL_OIDC_ENABLED: "{{ .Values.oidc.centralOIDC.enabled }}"
   CENTRAL_OIDC_CLIENT_ID: "{{ .Values.oidc.centralOIDC.clientId }}"
   EXTERNAL_OIDC_ENABLED: "{{ .Values.oidc.externalOIDC.enabled }}"
-  EXTERNAL_OIDC_ENDPOINT: "{{ .Values.oidc.externalOIDC.endpoint }}"
-  EXTERNAL_OIDC_CLIENT_ID: "{{ .Values.oidc.externalOIDC.clientID }}"
-  EXTERNAL_OIDC_CLIENT_SECRET: "{{ .Values.oidc.externalOIDC.clientSecret }}"
 ---
 apiVersion: v1
 kind: ConfigMap

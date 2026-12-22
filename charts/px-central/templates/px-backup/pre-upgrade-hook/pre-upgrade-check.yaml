@@ -313,12 +313,9 @@ spec:
               value: {{ .Values.oidc.centralOIDC.defaultEmail | quote }}
             - name: NEW_EXTERNAL_OIDC_ENABLED
               value: {{ .Values.oidc.externalOIDC.enabled | quote }}
-            - name: NEW_EXTERNAL_OIDC_ENDPOINT
-              value: {{ .Values.oidc.externalOIDC.endpoint | default "" | quote }}
-            - name: NEW_EXTERNAL_OIDC_CLIENT_ID
-              value: {{ .Values.oidc.externalOIDC.clientID | default "" | quote }}
-            - name: NEW_EXTERNAL_OIDC_CLIENT_SECRET
-              value: {{ .Values.oidc.externalOIDC.clientSecret | default "" | quote }}
+            # Credentials come from pxc-external-oidc-secret; flag removed values for a warning.
+            - name: LEGACY_EXTERNAL_OIDC_VALUES_SET
+              value: {{ include "px-central.legacyExternalOIDCValuesSet" . | quote }}
             - name: NEW_ORG_NAME
               value: {{ .Values.pxbackup.orgName | quote }}
             - name: NEW_STORAGE_CLASS_NAME
