@@ -262,6 +262,11 @@ spec:
               value: {{ .Values.oidc.centralOIDC.keyCloakBackendUserName | quote }}
             - name: ORG_NAME
               value: {{ .Values.pxbackup.orgName | quote }}
+            # The hook checks pxc-external-oidc-secret when external OIDC is enabled.
+            - name: EXTERNAL_OIDC_ENABLED
+              value: {{ .Values.oidc.externalOIDC.enabled | default false | quote }}
+            - name: LEGACY_EXTERNAL_OIDC_VALUES_SET
+              value: {{ include "px-central.legacyExternalOIDCValuesSet" . | quote }}
         {{- if eq $deployDedicatedMonitoringSystem true }}
             - name: DEDICATED_PROMETHEUS
               value: "true"
