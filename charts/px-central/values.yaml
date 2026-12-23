@@ -29,11 +29,10 @@ oidc:
     clientId: "pxcentral"
     updateAdminProfile: true
 
+  # When enabled, credentials come from the user-created secret pxc-external-oidc-secret
+  # (keys: endpoint, client-id, client-secret). See README "External OIDC credentials".
   externalOIDC:
     enabled: false
-    clientID:
-    clientSecret:
-    endpoint:
 
 proxy:
   azureProxyEnabled: false

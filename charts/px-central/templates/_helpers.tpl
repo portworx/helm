@@ -31,6 +31,17 @@ Create chart name and version as used by the chart label.
 {{- end }}
 
 {{/*
+"true" when a removed oidc.externalOIDC.{endpoint,clientID,clientSecret} value is still set.
+*/}}
+{{- define "px-central.legacyExternalOIDCValuesSet" -}}
+{{- if or .Values.oidc.externalOIDC.endpoint .Values.oidc.externalOIDC.clientID .Values.oidc.externalOIDC.clientSecret -}}
+true
+{{- else -}}
+false
+{{- end -}}
+{{- end }}
+
+{{/*
 Common labels
 */}}
 {{- define "px-central.labels" -}}
