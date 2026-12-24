@@ -585,6 +585,90 @@ stringData:
             </table>
             {{- end }}
 
+            {{/* SEPARATE SECTION FOR RetentionProtectionAtRisk - OUTSIDE the main loop */}}
+            {{- $hasRetentionAtRiskAlert := false }}
+            {{- range .Alerts }}
+              {{- if eq .Labels.alertname "RetentionProtectionAtRisk" }}
+                {{- $hasRetentionAtRiskAlert = true }}
+              {{- end }}
+            {{- end }}
+
+            {{- if $hasRetentionAtRiskAlert }}
+            <div class="pb-16" style="margin: 22px 0px; color: #bc1b06; font-size: 18px; font-weight: 500">
+                Critical Alert: Protected Backups About to Lose Their Protection Period
+            </div>
+
+            <div class="pb-16" style="color: #292929; font-size: 15px; font-weight: 700;">
+                The protected backups of the following backup schedules have less than one day left to extend their object lock. Make sure that the cloud credential of the backup location can extend object locks, and that the cluster is connected.
+            </div>
+
+            <table style="width: 100%; border-collapse: collapse; margin-top: 15px;">
+                <thead>
+                    <tr>
+                        <th style="border: 1px solid #ddd; padding: 12px; text-align: left; background-color: #f2f2f2; font-weight: bold;">Backup Schedule</th>
+                        <th style="border: 1px solid #ddd; padding: 12px; text-align: left; background-color: #f2f2f2; font-weight: bold;">Cluster</th>
+                        <th style="border: 1px solid #ddd; padding: 12px; text-align: left; background-color: #f2f2f2; font-weight: bold;">Backup Location</th>
+                        <th style="border: 1px solid #ddd; padding: 12px; text-align: left; background-color: #f2f2f2; font-weight: bold;">Backups at Risk</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    {{ range .Alerts }}
+                    {{- if eq .Labels.alertname "RetentionProtectionAtRisk" }}
+                    <tr>
+                        <td style="border: 1px solid #ddd; padding: 12px;">{{ .Labels.name }}</td>
+                        <td style="border: 1px solid #ddd; padding: 12px;">{{ .Labels.cluster }}</td>
+                        <td style="border: 1px solid #ddd; padding: 12px;">{{ .Labels.backup_location_name }}</td>
+                        <td style="border: 1px solid #ddd; padding: 12px;">{{ .Annotations.value }}</td>
+                    </tr>
+                    {{- end }}
+                    {{ end }}
+                </tbody>
+            </table>
+            {{- end }}
+
+            {{/* SEPARATE SECTION FOR RetentionPassDegraded - OUTSIDE the main loop */}}
+            {{- $hasRetentionDegradedAlert := false }}
+            {{- range .Alerts }}
+              {{- if eq .Labels.alertname "RetentionPassDegraded" }}
+                {{- $hasRetentionDegradedAlert = true }}
+              {{- end }}
+            {{- end }}
+
+            {{- if $hasRetentionDegradedAlert }}
+            <div class="pb-16" style="margin: 22px 0px; color: #bc1b06; font-size: 18px; font-weight: 500">
+                Warning Alert: Managed Retention Is Not Making Progress
+            </div>
+
+            <div class="pb-16" style="color: #292929; font-size: 15px; font-weight: 700;">
+                Managed retention made no progress for the following backup schedules in their last retention passes.
+            </div>
+
+            <table style="width: 100%; border-collapse: collapse; margin-top: 15px;">
+                <thead>
+                    <tr>
+                        <th style="border: 1px solid #ddd; padding: 12px; text-align: left; background-color: #f2f2f2; font-weight: bold;">Backup Schedule</th>
+                        <th style="border: 1px solid #ddd; padding: 12px; text-align: left; background-color: #f2f2f2; font-weight: bold;">Cluster</th>
+                        <th style="border: 1px solid #ddd; padding: 12px; text-align: left; background-color: #f2f2f2; font-weight: bold;">Backup Location</th>
+                        <th style="border: 1px solid #ddd; padding: 12px; text-align: left; background-color: #f2f2f2; font-weight: bold;">Reason</th>
+                        <th style="border: 1px solid #ddd; padding: 12px; text-align: left; background-color: #f2f2f2; font-weight: bold;">Passes Without Progress</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    {{ range .Alerts }}
+                    {{- if eq .Labels.alertname "RetentionPassDegraded" }}
+                    <tr>
+                        <td style="border: 1px solid #ddd; padding: 12px;">{{ .Labels.name }}</td>
+                        <td style="border: 1px solid #ddd; padding: 12px;">{{ .Labels.cluster }}</td>
+                        <td style="border: 1px solid #ddd; padding: 12px;">{{ .Labels.backup_location_name }}</td>
+                        <td style="border: 1px solid #ddd; padding: 12px;">{{ .Labels.error_reason }}</td>
+                        <td style="border: 1px solid #ddd; padding: 12px;">{{ .Annotations.value }}</td>
+                    </tr>
+                    {{- end }}
+                    {{ end }}
+                </tbody>
+            </table>
+            {{- end }}
+
             <div style="font-size: 14px" class="pb-16">
                 {{- $hasLicenseAlert := false }}
                 {{- range .Alerts }}

@@ -789,6 +789,37 @@ spec:
       for: 1m
       labels:
         severity: critical
+
+  - name: managed_retention_rules
+    rules:
+    - alert: RetentionProtectionAtRisk
+      annotations:
+        description: >-
+          {{`{{ $value }} protected backups of backup schedule "{{ $labels.name }}" (cluster "{{ $labels.cluster }}",
+          backup location "{{ $labels.backup_location_name }}") have less than one day left to extend their object
+          lock. After that, the schedule no longer meets its protection period. Make sure that the cloud credential
+          of the backup location can extend object locks, and that the cluster is connected.`}}
+        summary: {{`Protected backups of schedule "{{ $labels.name }}" are about to lose their protection period`}}
+        value: "{{`{{ $value }}`}}"
+      expr: pxbackup_retention_protection_at_risk > 0
+      for: 1m
+      labels:
+        severity: critical
+        user_id: "{{`{{ $labels.user_id }}`}}"
+
+    - alert: RetentionPassDegraded
+      annotations:
+        description: >-
+          {{`Managed retention for backup schedule "{{ $labels.name }}" (cluster "{{ $labels.cluster }}",
+          backup location "{{ $labels.backup_location_name }}") made no progress in the last {{ $value }} passes.
+          Reason: {{ $labels.error_reason }}.`}}
+        summary: {{`Managed retention for schedule "{{ $labels.name }}" is not making progress`}}
+        value: "{{`{{ $value }}`}}"
+      expr: pxbackup_retention_pass_degraded >= 3
+      for: 1m
+      labels:
+        severity: warning
+        user_id: "{{`{{ $labels.user_id }}`}}"
 {{- end -}}
 
 {{- $deployDedicatedMonitoringSystem := .Values.pxbackup.deployDedicatedMonitoringSystem }}
