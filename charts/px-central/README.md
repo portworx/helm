@@ -411,15 +411,15 @@ Image (`images.<key>`) | Image name | Default tag | Module
 `setupHookImage` | `pxcentral-onprem-hook-base` | `3.3.0-staging` | `pxCentral`
 `pxBackupImage` | `px-backup-base` | `3.3.0-staging` | `pxBackup`
 `mongodbImage` | `mongodb` | `8.0.38` | `pxBackup`
-`telemetryEnvoyImage` | `edge-envoy` | `2.0.115` | `pxBackup`
-`telemetryRegistrationImage` | `ccm-go` | `1.4.54` | `pxBackup`
+`telemetryEnvoyImage` | `edge-envoy` | `2.0.169` | `pxBackup`
+`telemetryRegistrationImage` | `ccm-go` | `1.4.95` | `pxBackup`
 `telemetryMetricsCollectorImage` | `realtime-metrics` | `1.0.38` | `pxBackup`
 `telemetryDataCollectorImage` | `px-backup-telemetry-collector-base` | `3.3.0-staging` | `pxBackup`
-`telemetryLogUploadImage` | `log-upload` | `px-1.1.155` | `pxBackup`
-`pxBackupPrometheusImage` | `prometheus` | `v3.13.1` | `pxBackup`
+`telemetryLogUploadImage` | `log-upload` | `1.2.16` | `pxBackup`
+`pxBackupPrometheusImage` | `prometheus` | `v3.17.0` | `pxBackup`
 `pxBackupAlertmanagerImage` | `alertmanager` | `v0.33.0` | `pxBackup`
-`pxBackupPrometheusOperatorImage` | `prometheus-operator` | `v0.92.0` | `pxBackup`
-`pxBackupPrometheusConfigReloaderImage` | `prometheus-config-reloader` | `v0.92.0` | `pxBackup`
+`pxBackupPrometheusOperatorImage` | `prometheus-operator` | `v0.96.0` | `pxBackup`
+`pxBackupPrometheusConfigReloaderImage` | `prometheus-config-reloader` | `v0.96.0` | `pxBackup`
 
 
 ### PX-Backup parameters
