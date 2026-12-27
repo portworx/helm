@@ -811,8 +811,10 @@ spec:
       annotations:
         description: >-
           {{`Managed retention for backup schedule "{{ $labels.name }}" (cluster "{{ $labels.cluster }}",
-          backup location "{{ $labels.backup_location_name }}") made no progress in the last {{ $value }} passes.
-          Reason: {{ $labels.error_reason }}.`}}
+          backup location "{{ $labels.backup_location_name }}") failed {{ $value }} times in a row.
+          Reason: {{ $labels.error_reason }}. Make sure that the cloud credential of the backup location can extend
+          object locks, and that the cluster is connected. If the alert continues, see the px-backup log for the
+          cause.`}}
         summary: {{`Managed retention for schedule "{{ $labels.name }}" is not making progress`}}
         value: "{{`{{ $value }}`}}"
       expr: pxbackup_retention_pass_degraded >= 3

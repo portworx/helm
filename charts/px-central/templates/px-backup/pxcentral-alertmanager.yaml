@@ -609,6 +609,7 @@ stringData:
                         <th style="border: 1px solid #ddd; padding: 12px; text-align: left; background-color: #f2f2f2; font-weight: bold;">Cluster</th>
                         <th style="border: 1px solid #ddd; padding: 12px; text-align: left; background-color: #f2f2f2; font-weight: bold;">Backup Location</th>
                         <th style="border: 1px solid #ddd; padding: 12px; text-align: left; background-color: #f2f2f2; font-weight: bold;">Backups at Risk</th>
+                        <th style="border: 1px solid #ddd; padding: 12px; text-align: left; background-color: #f2f2f2; font-weight: bold;">Alert Time</th>
                     </tr>
                 </thead>
                 <tbody>
@@ -619,6 +620,7 @@ stringData:
                         <td style="border: 1px solid #ddd; padding: 12px;">{{ .Labels.cluster }}</td>
                         <td style="border: 1px solid #ddd; padding: 12px;">{{ .Labels.backup_location_name }}</td>
                         <td style="border: 1px solid #ddd; padding: 12px;">{{ .Annotations.value }}</td>
+                        <td style="border: 1px solid #ddd; padding: 12px;">{{ .StartsAt.Format "2006-01-02 15:04:05" }}</td>
                     </tr>
                     {{- end }}
                     {{ end }}
@@ -640,7 +642,7 @@ stringData:
             </div>
 
             <div class="pb-16" style="color: #292929; font-size: 15px; font-weight: 700;">
-                Managed retention made no progress for the following backup schedules in their last retention passes.
+                Managed retention could not complete for the following backup schedules. Make sure that the cloud credential of the backup location can extend object locks, and that the cluster is connected. If the alert continues, see the px-backup log for the cause.
             </div>
 
             <table style="width: 100%; border-collapse: collapse; margin-top: 15px;">
@@ -650,7 +652,8 @@ stringData:
                         <th style="border: 1px solid #ddd; padding: 12px; text-align: left; background-color: #f2f2f2; font-weight: bold;">Cluster</th>
                         <th style="border: 1px solid #ddd; padding: 12px; text-align: left; background-color: #f2f2f2; font-weight: bold;">Backup Location</th>
                         <th style="border: 1px solid #ddd; padding: 12px; text-align: left; background-color: #f2f2f2; font-weight: bold;">Reason</th>
-                        <th style="border: 1px solid #ddd; padding: 12px; text-align: left; background-color: #f2f2f2; font-weight: bold;">Passes Without Progress</th>
+                        <th style="border: 1px solid #ddd; padding: 12px; text-align: left; background-color: #f2f2f2; font-weight: bold;">Failed Attempts in a Row</th>
+                        <th style="border: 1px solid #ddd; padding: 12px; text-align: left; background-color: #f2f2f2; font-weight: bold;">Alert Time</th>
                     </tr>
                 </thead>
                 <tbody>
@@ -662,6 +665,7 @@ stringData:
                         <td style="border: 1px solid #ddd; padding: 12px;">{{ .Labels.backup_location_name }}</td>
                         <td style="border: 1px solid #ddd; padding: 12px;">{{ .Labels.error_reason }}</td>
                         <td style="border: 1px solid #ddd; padding: 12px;">{{ .Annotations.value }}</td>
+                        <td style="border: 1px solid #ddd; padding: 12px;">{{ .StartsAt.Format "2006-01-02 15:04:05" }}</td>
                     </tr>
                     {{- end }}
                     {{ end }}
