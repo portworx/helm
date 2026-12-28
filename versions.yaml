@@ -4,7 +4,7 @@ modules:
     pxcentralOnpremUiFrontend: "docker.io/portworx/pxcentral-onprem-ui-frontend-private:3.3.0-staging"
     pxcentralOnpremUiLhbackend: "docker.io/portworx/pxcentral-onprem-ui-lhbackend-private:3.3.0-staging"
     pxcentralOnpremSetup: "docker.io/portworx/pxcentral-onprem-hook-base:3.3.0-staging"
-    postgresql: "docker.io/portworx/postgresql:18.6"
+    postgresql: "docker.io/portworx/postgresql:18.7"
     keycloak: "docker.io/portworx/keycloak:26.8.2_v2"
     keycloakLoginTheme: "docker.io/portworx/sb-keycloak-login-theme:3.3.0-staging"
     busybox: "docker.io/portworx/busybox:1.38.0"
