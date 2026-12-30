@@ -1,7 +1,7 @@
 docker.io/portworx/pxcentral-onprem-ui-frontend:3.3.0-staging
 docker.io/portworx/pxcentral-onprem-ui-lhbackend:3.3.0-staging
 docker.io/portworx/pxcentral-onprem-hook:3.3.0-staging
-docker.io/portworx/postgresql:18.6
+docker.io/portworx/postgresql:18.7
 docker.io/portworx/keycloak:26.8.2_v2
 docker.io/portworx/keycloak-login-theme:3.3.0-staging
 docker.io/portworx/busybox:1.38.0

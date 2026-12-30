@@ -404,7 +404,7 @@ Image (`images.<key>`) | Image name | Default tag | Module
 --- | --- | --- | ---
 `pxcentralFrontendImage` | `pxcentral-onprem-ui-frontend-private` | `3.3.0-staging` | `pxCentral`
 `pxcentralMiddlewareImage` | `pxcentral-onprem-ui-lhbackend-private` | `3.3.0-staging` | `pxCentral`
-`keycloakBackendImage` | `postgresql` | `18.4` | `pxCentral`
+`keycloakBackendImage` | `postgresql` | `18.7` | `pxCentral`
 `keycloakFrontendImage` | `keycloak` | `26.6.4_v2` | `pxCentral`
 `keycloakLoginThemeImage` | `sb-keycloak-login-theme` | `3.3.0-staging` | `pxCentral`
 `keycloakInitContainerImage` | `busybox` | `1.35.0` | `pxCentral`
