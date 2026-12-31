@@ -136,6 +136,9 @@ spec:
       - args:
           - -namespaces={{ .Release.Namespace }}
           - --kubelet-service={{ .Release.Namespace }}/kubelet
+          {{- /* v0.96.0 enables this gate by default. It needs extra status permissions and adds a finalizer to the
+          Prometheus and Alertmanager resources, which blocks namespace deletion once the operator is uninstalled. */}}
+          - --feature-gates=StatusForConfigurationResources=false
           - --prometheus-config-reloader={{ include "px.image" (dict "key" "pxBackupPrometheusConfigReloaderImage" "root" .) }}
         image: {{ include "px.image" (dict "key" "pxBackupPrometheusOperatorImage" "root" .) }}
         name: prometheus-operator
