@@ -3,7 +3,7 @@ entries:
   portworx:
   - apiVersion: v1
     appVersion: 3.7.2
-    created: "2026-12-17T08:52:31.331016826Z"
+    created: "2026-12-31T15:05:56.894908707Z"
     description: A Helm chart for installing Portworx on Kubernetes.
     digest: 9faab3c7a0cf304f2db4c41a7d82aeddb81c92981ee6a7b530c17afc74d06eb0
     home: https://www.purestorage.com/products/cloud-native-applications/portworx.html
@@ -28,7 +28,7 @@ entries:
     version: 10.2.0
   - apiVersion: v1
     appVersion: 3.7.1
-    created: "2026-12-17T08:52:31.32713219Z"
+    created: "2026-12-31T15:05:56.89077253Z"
     description: A Helm chart for installing Portworx on Kubernetes.
     digest: f61710756e9d0c9cba0a1366378f65949174592e0485eb16f51598aa32672ff4
     home: https://www.purestorage.com/products/cloud-native-applications/portworx.html
@@ -53,7 +53,7 @@ entries:
     version: 10.1.0
   - apiVersion: v1
     appVersion: 3.7.0
-    created: "2026-12-17T08:52:31.323290317Z"
+    created: "2026-12-31T15:05:56.887012419Z"
     description: A Helm chart for installing Portworx on Kubernetes.
     digest: c7f746c8adc1be2e0a68653af2189cdc90c2428a0d893b9cad522603c9c737ce
     home: https://www.purestorage.com/products/cloud-native-applications/portworx.html
@@ -78,7 +78,7 @@ entries:
     version: 10.0.0
   - apiVersion: v1
     appVersion: 3.6.2
-    created: "2026-12-17T08:52:31.469526909Z"
+    created: "2026-12-31T15:05:57.031702693Z"
     description: A Helm chart for installing Portworx on Kubernetes.
     digest: 6163082e50c1ac8712e7ec488a74c373324ba5132d79a03df1b72c8ba8569b3b
     home: https://www.purestorage.com/products/cloud-native-applications/portworx.html
@@ -103,7 +103,7 @@ entries:
     version: 9.2.1
   - apiVersion: v1
     appVersion: 3.6.2
-    created: "2026-12-17T08:52:31.466123628Z"
+    created: "2026-12-31T15:05:57.028455607Z"
     description: A Helm chart for installing Portworx on Kubernetes.
     digest: 996a4187b55160ed0137977c0d10d40cf8747c00d0d04b9531524eb81e50e6df
     home: https://www.purestorage.com/products/cloud-native-applications/portworx.html
@@ -128,7 +128,7 @@ entries:
     version: 9.2.0
   - apiVersion: v1
     appVersion: 3.6.1
-    created: "2026-12-17T08:52:31.462577253Z"
+    created: "2026-12-31T15:05:57.024532988Z"
     description: A Helm chart for installing Portworx on Kubernetes.
     digest: 7c174c18e5053334fa4d03a7596305432b89b39bd077e5458ca3fb133eb1c5e8
     home: https://www.purestorage.com/products/cloud-native-applications/portworx.html
@@ -153,7 +153,7 @@ entries:
     version: 9.1.1
   - apiVersion: v1
     appVersion: 3.6.1
-    created: "2026-12-17T08:52:31.458801564Z"
+    created: "2026-12-31T15:05:57.0209286Z"
     description: A Helm chart for installing Portworx on Kubernetes.
     digest: 645f2f0f90ea735ff62589641fa61e4b3a0c0e4e72b1cd18df5e82ab46eabb39
     home: https://www.purestorage.com/products/cloud-native-applications/portworx.html
@@ -178,7 +178,7 @@ entries:
     version: 9.1.0
   - apiVersion: v1
     appVersion: 3.6.0
-    created: "2026-12-17T08:52:31.455633646Z"
+    created: "2026-12-31T15:05:57.016965465Z"
     description: A Helm chart for installing Portworx on Kubernetes.
     digest: be4faefae633d54b04b02ed46d888912f17a2bda75a907372e7f53a3e1c3cc56
     home: https://www.purestorage.com/products/cloud-native-applications/portworx.html
@@ -203,7 +203,7 @@ entries:
     version: 9.0.1
   - apiVersion: v1
     appVersion: 3.6.0
-    created: "2026-12-17T08:52:31.451013373Z"
+    created: "2026-12-31T15:05:57.013757985Z"
     description: A Helm chart for installing Portworx on Kubernetes.
     digest: 3784de931f0bc5704e30fcfdfeaa5faa320b8c10dfac5c920050d92cd2461a52
     home: https://www.purestorage.com/products/cloud-native-applications/portworx.html
@@ -228,7 +228,7 @@ entries:
     version: 9.0.0
   - apiVersion: v1
     appVersion: 3.5.2
-    created: "2026-12-17T08:52:31.446759825Z"
+    created: "2026-12-31T15:05:57.009938915Z"
     description: A Helm chart for installing Portworx on Kubernetes.
     digest: 93e8acc62383fe9340769f6c52bfe1c844ea760fe1579c1d96331302ad8403ec
     home: https://www.purestorage.com/products/cloud-native-applications/portworx.html
@@ -253,7 +253,7 @@ entries:
     version: 8.2.2
   - apiVersion: v1
     appVersion: 3.5.2
-    created: "2026-12-17T08:52:31.442194086Z"
+    created: "2026-12-31T15:05:57.006342453Z"
     description: A Helm chart for installing Portworx on Kubernetes.
     digest: 8defe5838b883b55f452d903538fd145a036ef31183a476e29650c5977f9ab70
     home: https://www.purestorage.com/products/cloud-native-applications/portworx.html
@@ -278,7 +278,7 @@ entries:
     version: 8.2.1
   - apiVersion: v1
     appVersion: 3.5.2
-    created: "2026-12-17T08:52:31.438784087Z"
+    created: "2026-12-31T15:05:57.003375051Z"
     description: A Helm chart for installing Portworx on Kubernetes.
     digest: 74bb965502a323d0d35a20c0f6ac8e950ef0cf123d367f8e97a2662dd513d5dc
     home: https://www.purestorage.com/products/cloud-native-applications/portworx.html
@@ -303,7 +303,7 @@ entries:
     version: 8.2.0
   - apiVersion: v1
     appVersion: 3.5.2
-    created: "2026-12-17T08:52:31.435786843Z"
+    created: "2026-12-31T15:05:56.999606023Z"
     description: A Helm chart for installing Portworx on Kubernetes.
     digest: 91734a4b8fe9218dbb6e339bd21a35a993a6f90acdaf6f6de9973818154680b7
     home: https://www.purestorage.com/products/cloud-native-applications/portworx.html
@@ -328,7 +328,7 @@ entries:
     version: 8.1.0
   - apiVersion: v1
     appVersion: 3.5.2
-    created: "2026-12-17T08:52:31.432227261Z"
+    created: "2026-12-31T15:05:56.996064004Z"
     description: A Helm chart for installing Portworx on Kubernetes.
     digest: 7f771ef91378bc4b06841ed222f36637295f11fde2ce0346d073fdc57d5340b0
     home: https://www.purestorage.com/products/cloud-native-applications/portworx.html
@@ -353,7 +353,7 @@ entries:
     version: 8.0.2
   - apiVersion: v1
     appVersion: 3.5.1
-    created: "2026-12-17T08:52:31.42887526Z"
+    created: "2026-12-31T15:05:56.99267662Z"
     description: A Helm chart for installing Portworx on Kubernetes.
     digest: ea8f1ce57998b1cfaaa42f9a6edc9035fe11a478222e171d571085890075b185
     home: https://portworx.com/
@@ -378,7 +378,7 @@ entries:
     version: 8.0.1
   - apiVersion: v1
     appVersion: 3.5.0
-    created: "2026-12-17T08:52:31.425596268Z"
+    created: "2026-12-31T15:05:56.989330229Z"
     description: A Helm chart for installing Portworx on Kubernetes.
     digest: 4f45f3d34876bb6a5550bdb98472e62c655972614dbe863126e3bbe9279cec74
     home: https://portworx.com/
@@ -403,7 +403,7 @@ entries:
     version: 8.0.0
   - apiVersion: v1
     appVersion: 3.4.2
-    created: "2026-12-17T08:52:31.422465975Z"
+    created: "2026-12-31T15:05:56.986450525Z"
     description: A Helm chart for installing Portworx on Kubernetes.
     digest: c0b61dfed18df0cb336c55a0d19f478a6dad2460efba3976aeba59ecb1851e54
     home: https://portworx.com/
@@ -428,7 +428,7 @@ entries:
     version: 7.0.5
   - apiVersion: v1
     appVersion: 3.4.1
-    created: "2026-12-17T08:52:31.418770953Z"
+    created: "2026-12-31T15:05:56.982953339Z"
     description: A Helm chart for installing Portworx on Kubernetes.
     digest: 87c475cf51353da3653324dbfeb5b9c18305563b7f00a4454efdc71324f649be
     home: https://portworx.com/
@@ -453,7 +453,7 @@ entries:
     version: 7.0.4
   - apiVersion: v1
     appVersion: 3.4.1
-    created: "2026-12-17T08:52:31.415468737Z"
+    created: "2026-12-31T15:05:56.979288336Z"
     description: A Helm chart for installing Portworx on Kubernetes.
     digest: 6983f95ab269fb37f30364be60fb92810e9a299868460a3078616538b0448eb5
     home: https://portworx.com/
@@ -478,7 +478,7 @@ entries:
     version: 7.0.3
   - apiVersion: v1
     appVersion: 3.4.0.1
-    created: "2026-12-17T08:52:31.411783196Z"
+    created: "2026-12-31T15:05:56.975825039Z"
     description: A Helm chart for installing Portworx on Kubernetes.
     digest: 298ac7406beb8b8f85eebf56d326ec350c91de165d5659e66331cbe60a80edfd
     home: https://portworx.com/
@@ -503,7 +503,7 @@ entries:
     version: 7.0.2
   - apiVersion: v1
     appVersion: 3.4.0.1
-    created: "2026-12-17T08:52:31.408684791Z"
+    created: "2026-12-31T15:05:56.972323976Z"
     description: A Helm chart for installing Portworx on Kubernetes.
     digest: 8518b063176fb7555f232d9d4c113b8b7ec2872f1e8e0f192290e4a746a1e1a9
     home: https://portworx.com/
@@ -528,7 +528,7 @@ entries:
     version: 7.0.1
   - apiVersion: v1
     appVersion: 3.4.0
-    created: "2026-12-17T08:52:31.405207333Z"
+    created: "2026-12-31T15:05:56.969159689Z"
     description: A Helm chart for installing Portworx on Kubernetes.
     digest: 35dade33ac75f86e41418d5d2ff21a16f3bb50a0850bb947e1e2b45c851fa09a
     home: https://portworx.com/
@@ -553,7 +553,7 @@ entries:
     version: 7.0.0
   - apiVersion: v1
     appVersion: 3.3.1.3
-    created: "2026-12-17T08:52:31.401443817Z"
+    created: "2026-12-31T15:05:56.965931211Z"
     description: A Helm chart for installing Portworx on Kubernetes.
     digest: bf52382e1589a97130033c20d7fa150f2af00e29ae124f64d79ee71809ded29b
     home: https://portworx.com/
@@ -578,7 +578,7 @@ entries:
     version: 6.1.1
   - apiVersion: v1
     appVersion: 3.3.1.3
-    created: "2026-12-17T08:52:31.397994952Z"
+    created: "2026-12-31T15:05:56.962502981Z"
     description: A Helm chart for installing Portworx on Kubernetes.
     digest: 17093f3d9e21ace0fb5c516186d7fc291234d0031473cc3283bd132f3a9a6b1c
     home: https://portworx.com/
@@ -603,7 +603,7 @@ entries:
     version: 6.1.0
   - apiVersion: v1
     appVersion: 3.3.1.3
-    created: "2026-12-17T08:52:31.394911081Z"
+    created: "2026-12-31T15:05:56.959324786Z"
     description: A Helm chart for installing Portworx on Kubernetes.
     digest: 7531f2a59f75be48a37a097bfc47ed579c41769c35d76171c7b95615c64124ae
     home: https://portworx.com/
@@ -628,7 +628,7 @@ entries:
     version: 6.0.5
   - apiVersion: v1
     appVersion: 3.3.1.2
-    created: "2026-12-17T08:52:31.391723142Z"
+    created: "2026-12-31T15:05:56.95650114Z"
     description: A Helm chart for installing Portworx on Kubernetes.
     digest: 8bb90f7bcdcfa75d23c260873cd1d089dd9f3a1db205e670cd5ad83569471813
     home: https://portworx.com/
@@ -653,7 +653,7 @@ entries:
     version: 6.0.4
   - apiVersion: v1
     appVersion: 3.3.1.1
-    created: "2026-12-17T08:52:31.387887452Z"
+    created: "2026-12-31T15:05:56.952655795Z"
     description: A Helm chart for installing Portworx on Kubernetes.
     digest: 552c30a67535a8ded9fff133c4a8ed9f54a70cd270268d362d6b29c2ee0b8dcb
     home: https://portworx.com/
@@ -678,7 +678,7 @@ entries:
     version: 6.0.3
   - apiVersion: v1
     appVersion: 3.3.1
-    created: "2026-12-17T08:52:31.385098548Z"
+    created: "2026-12-31T15:05:56.949248531Z"
     description: A Helm chart for installing Portworx on Kubernetes.
     digest: 49075ec12acdf8c08430f7dd7dfe563c7d25aef6585f2f97fb065f0c63036c8b
     home: https://portworx.com/
@@ -703,7 +703,7 @@ entries:
     version: 6.0.2
   - apiVersion: v1
     appVersion: 3.3.0.1
-    created: "2026-12-17T08:52:31.381888522Z"
+    created: "2026-12-31T15:05:56.945885889Z"
     description: A Helm chart for installing Portworx on Kubernetes.
     digest: dc471005e5c3e7b1aa150042e03021d94a2b30239eb0055a4f6c20d47bcd755c
     home: https://portworx.com/
@@ -728,7 +728,7 @@ entries:
     version: 6.0.1
   - apiVersion: v1
     appVersion: 3.3.0
-    created: "2026-12-17T08:52:31.378511071Z"
+    created: "2026-12-31T15:05:56.943159649Z"
     description: A Helm chart for installing Portworx on Kubernetes.
     digest: 6e0cd8da586141b228a00ad741de07037465fa17e7de023942f1d9986045f2a8
     home: https://portworx.com/
@@ -753,7 +753,7 @@ entries:
     version: 6.0.0
   - apiVersion: v1
     appVersion: 3.2.4
-    created: "2026-12-17T08:52:31.375367575Z"
+    created: "2026-12-31T15:05:56.939923315Z"
     description: A Helm chart for installing Portworx on Kubernetes.
     digest: 2256989146a27dfd658b18b6a03c4dee296655038c6547285f7dca1af2c65e35
     home: https://portworx.com/
@@ -778,7 +778,7 @@ entries:
     version: 5.2.2
   - apiVersion: v1
     appVersion: 3.2.3
-    created: "2026-12-17T08:52:31.371812759Z"
+    created: "2026-12-31T15:05:56.936759888Z"
     description: A Helm chart for installing Portworx on Kubernetes.
     digest: 6d75ff426557a12c5fdf365fa7609dbdd0587e5854d263ff22b8413ca94d3609
     home: https://portworx.com/
@@ -803,7 +803,7 @@ entries:
     version: 5.2.1
   - apiVersion: v1
     appVersion: 3.2.3
-    created: "2026-12-17T08:52:31.368920385Z"
+    created: "2026-12-31T15:05:56.934029668Z"
     description: A Helm chart for installing Portworx on Kubernetes.
     digest: d35ccbafc7be55cdfe8363fca9b64fb5f8636fb3ac801e5c7deecde650cec4f7
     home: https://portworx.com/
@@ -828,7 +828,7 @@ entries:
     version: 5.2.0
   - apiVersion: v1
     appVersion: 3.2.3
-    created: "2026-12-17T08:52:31.365432777Z"
+    created: "2026-12-31T15:05:56.930433439Z"
     description: A Helm chart for installing Portworx on Kubernetes.
     digest: 990fd545cb09b0b174c430963764eaf4879c442b2428007c8605ee8a98f50642
     home: https://portworx.com/
@@ -853,7 +853,7 @@ entries:
     version: 5.1.6
   - apiVersion: v1
     appVersion: 3.2.2.2
-    created: "2026-12-17T08:52:31.36211114Z"
+    created: "2026-12-31T15:05:56.926763431Z"
     description: A Helm chart for installing Portworx on Kubernetes.
     digest: 6ada879d42745e64f5687b6d8b12f3b786fe1e135ff8e028f840ba6811b17908
     home: https://portworx.com/
@@ -878,7 +878,7 @@ entries:
     version: 5.1.5
   - apiVersion: v1
     appVersion: 3.2.2.1
-    created: "2026-12-17T08:52:31.358873407Z"
+    created: "2026-12-31T15:05:56.923294215Z"
     description: A Helm chart for installing Portworx on Kubernetes.
     digest: 91414d94915174a2c60cb770abea6e0ceeb325911819c812c805921e9b5bce81
     home: https://portworx.com/
@@ -903,7 +903,7 @@ entries:
     version: 5.1.4
   - apiVersion: v1
     appVersion: 3.2.2
-    created: "2026-12-17T08:52:31.355817288Z"
+    created: "2026-12-31T15:05:56.92018872Z"
     description: A Helm chart for installing Portworx on Kubernetes.
     digest: 1ea8fd443acfb4cc30819272322333bd5a3a403caa252739935085461dd23433
     home: https://portworx.com/
@@ -928,7 +928,7 @@ entries:
     version: 5.1.3
   - apiVersion: v1
     appVersion: 3.2.1.2
-    created: "2026-12-17T08:52:31.352215906Z"
+    created: "2026-12-31T15:05:56.916658329Z"
     description: A Helm chart for installing Portworx on Kubernetes.
     digest: d93f68765ea3dfe27afa68e9f4dfe17fa4bd14f58fe872873a78cca18f5faef8
     home: https://portworx.com/
@@ -953,7 +953,7 @@ entries:
     version: 5.1.2
   - apiVersion: v1
     appVersion: 3.2.1.1
-    created: "2026-12-17T08:52:31.350544303Z"
+    created: "2026-12-31T15:05:56.914939351Z"
     description: A Helm chart for installing Portworx on Kubernetes.
     digest: f80e1de041983764ef0bc0fcec0ef02b88174e1cc499ae9c07cfb35b25f9f753
     home: https://portworx.com/
@@ -978,7 +978,7 @@ entries:
     version: 5.1.1
   - apiVersion: v1
     appVersion: 3.2.1
-    created: "2026-12-17T08:52:31.348145458Z"
+    created: "2026-12-31T15:05:56.912672708Z"
     description: A Helm chart for installing Portworx on Kubernetes.
     digest: fcb5b7beff0e26563d3ab211fa5ab684d4c3f99fa3519c950f9a52e63ba5baf5
     home: https://portworx.com/
@@ -1003,7 +1003,7 @@ entries:
     version: 5.1.0
   - apiVersion: v1
     appVersion: 3.2.0
-    created: "2026-12-17T08:52:31.346470107Z"
+    created: "2026-12-31T15:05:56.910950885Z"
     description: A Helm chart for installing Portworx on Kubernetes.
     digest: 5e1578d0d3d74b4a6dda9dca765eee84226f8676925573a6aa66d0fb8c129b92
     home: https://portworx.com/
@@ -1028,7 +1028,7 @@ entries:
     version: 5.0.0
   - apiVersion: v1
     appVersion: 3.1.9
-    created: "2026-12-17T08:52:31.344180208Z"
+    created: "2026-12-31T15:05:56.908431834Z"
     description: A Helm chart for installing Portworx on Kubernetes.
     digest: 8c2fd81dc8982ac1a99582a5c5403305f2ae4dbf8eb8c153efd79180d54eb1e9
     home: https://portworx.com/
@@ -1053,7 +1053,7 @@ entries:
     version: 4.1.1
   - apiVersion: v1
     appVersion: 3.1.7
-    created: "2026-12-17T08:52:31.342382804Z"
+    created: "2026-12-31T15:05:56.906690134Z"
     description: A Helm chart for installing Portworx on Kubernetes.
     digest: b0d4f9cf1a51d5f83545052511fec73c68341fa34d262dd967eab12b27819ca7
     home: https://portworx.com/
@@ -1078,7 +1078,7 @@ entries:
     version: 4.1.0
   - apiVersion: v1
     appVersion: 3.1.4
-    created: "2026-12-17T08:52:31.339991313Z"
+    created: "2026-12-31T15:05:56.904379384Z"
     description: A Helm chart for installing Portworx on Kubernetes.
     digest: 94e8f1000109f518010575ecaf2274ad3c5845c273d28d6292f80df88e3acea1
     home: https://portworx.com/
@@ -1103,7 +1103,7 @@ entries:
     version: 4.0.0
   - apiVersion: v1
     appVersion: 3.1.0
-    created: "2026-12-17T08:52:31.338428525Z"
+    created: "2026-12-31T15:05:56.902763993Z"
     description: A Helm chart for installing Portworx on Kubernetes.
     digest: 630d982316d27542d6a2f137793fa755e366d911d56de531b011ff27ea5f04f5
     home: https://portworx.com/
@@ -1128,7 +1128,7 @@ entries:
     version: 3.1.0
   - apiVersion: v1
     appVersion: 3.0.0
-    created: "2026-12-17T08:52:31.336661329Z"
+    created: "2026-12-31T15:05:56.900794415Z"
     description: A Helm chart for installing Portworx on Kubernetes.
     digest: b7713dc5e4b3b30efcfb5c42771fa69140daacf0fa348906694fa623f7648754
     home: https://portworx.com/
@@ -1153,7 +1153,7 @@ entries:
     version: 3.0.0
   - apiVersion: v1
     appVersion: 2.13.3
-    created: "2026-12-17T08:52:31.334941663Z"
+    created: "2026-12-31T15:05:56.899071749Z"
     description: A Helm chart for installing Portworx on Kubernetes.
     digest: f154989402d3582968ef7d8211c830dd6771a357f6e7da957176ff1bc47d81a6
     home: https://portworx.com/
@@ -1178,7 +1178,7 @@ entries:
     version: 2.13.3
   - apiVersion: v1
     appVersion: 2.12.2
-    created: "2026-12-17T08:52:31.334005222Z"
+    created: "2026-12-31T15:05:56.898154366Z"
     description: A Helm chart for installing Portworx on Kubernetes.
     digest: 6f82f0772cea7e5bbee59b44fd06cf15439e42d1d96ea5ca73ad0546ac4e39c7
     home: https://portworx.com/
@@ -1203,7 +1203,7 @@ entries:
     version: 2.13.0
   - apiVersion: v1
     appVersion: 2.11.4
-    created: "2026-12-17T08:52:31.332611971Z"
+    created: "2026-12-31T15:05:56.896542613Z"
     description: A Helm chart for installing Portworx on Kubernetes.
     digest: db0319e7e0aff6a233af0187970a60a431d87f98f961dd4a11e110ef68a8e420
     home: https://portworx.com/
@@ -1216,7 +1216,7 @@ entries:
     version: 2.11.4
   - apiVersion: v1
     appVersion: 2.10.3
-    created: "2026-12-17T08:52:31.331806799Z"
+    created: "2026-12-31T15:05:56.895747415Z"
     description: A Helm chart for installing Portworx on Kubernetes.
     digest: 162b316899c5023708ee0edc4083215646fe8c8458d34f79f9f13c2c376e0d0d
     home: https://portworx.com/
@@ -1229,7 +1229,7 @@ entries:
     version: 2.10.3
   - apiVersion: v1
     appVersion: 2.9.1
-    created: "2026-12-17T08:52:31.335752142Z"
+    created: "2026-12-31T15:05:56.899855177Z"
     description: A Helm chart for installing Portworx on Kubernetes.
     digest: 71a44b527872750c42c9c39a6e3e03c431e0d74063aa8abf70d11f1401fddad2
     home: https://portworx.com/
@@ -1241,7 +1241,7 @@ entries:
     - https://raw.githubusercontent.com/portworx/helm/PB-20486-prometheus-cve-bump-3.3.0-staging/stable/portworx-2.9.1.tgz
     version: 2.9.1
   - apiVersion: v1
-    created: "2026-12-17T08:52:31.318551321Z"
+    created: "2026-12-31T15:05:56.881423103Z"
     description: A Helm chart for installing Portworx on Kubernetes.
     digest: c312df602c509a2c5d60d6197ec137bf8484ecffb3444f1ded6be19964bc3c9f
     home: https://portworx.com/
@@ -1253,7 +1253,7 @@ entries:
     - https://raw.githubusercontent.com/portworx/helm/PB-20486-prometheus-cve-bump-3.3.0-staging/stable/portworx-1.0.1.tgz
     version: 1.0.1
   - apiVersion: v1
-    created: "2026-12-17T08:52:31.3177362Z"
+    created: "2026-12-31T15:05:56.880531616Z"
     description: A Helm chart for installing Portworx on Kubernetes.
     digest: ac01a7ae62587285d9a29e2d36c386727eb96694810a563ecf723b21f7582dec
     home: https://portworx.com/
@@ -1267,7 +1267,7 @@ entries:
   portworx-daemonSet:
   - apiVersion: v1
     appVersion: 2.13.5
-    created: "2026-12-17T08:52:31.471940236Z"
+    created: "2026-12-31T15:05:57.034069891Z"
     description: A Helm chart for installing Portworx on Kubernetes.
     digest: 01c9131ded26e1960fb11ddac49f86ecf36e22bd2f44e320582f8c1be6b28119
     home: https://portworx.com/
@@ -1292,7 +1292,7 @@ entries:
     version: 2.13.5
   - apiVersion: v1
     appVersion: 2.12.2
-    created: "2026-12-17T08:52:31.471016024Z"
+    created: "2026-12-31T15:05:57.033193435Z"
     description: A Helm chart for installing Portworx on Kubernetes.
     digest: 6a150290915cf7da30ee04cd157b32491e725bb7a1d8e02c561d5c660bbefb6b
     home: https://portworx.com/
@@ -1318,7 +1318,7 @@ entries:
   px-backup:
   - apiVersion: v1
     appVersion: 1.2.4
-    created: "2026-12-17T08:52:31.481509227Z"
+    created: "2026-12-31T15:05:57.044031844Z"
     description: A Helm chart for installing PX-Backup with PX-Central on Kubernetes
       and Openshift
     digest: 4e1c290efdbd1cf8487e81e4b02b945d2be6aa5b3b9771091214d39c4cd6b868
@@ -1340,7 +1340,7 @@ entries:
     version: 1.2.4
   - apiVersion: v1
     appVersion: 1.2.3
-    created: "2026-12-17T08:52:31.480940504Z"
+    created: "2026-12-31T15:05:57.043460887Z"
     description: A Helm chart for installing PX-Backup with PX-Central on Kubernetes
       and Openshift
     digest: 5041aaabb806d9075722c79d34f9dec8f4e80a75f5346d097cb0123417b08c2d
@@ -1362,7 +1362,7 @@ entries:
     version: 1.2.3
   - apiVersion: v1
     appVersion: 1.2.2
-    created: "2026-12-17T08:52:31.480338348Z"
+    created: "2026-12-31T15:05:57.042835701Z"
     description: A Helm chart for installing PX-Backup with PX-Central on Kubernetes
       and Openshift
     digest: 5536c872859c726b4dd1cff1bcd21ef4f56903d58fcbbe5b4859b5bd242873cf
@@ -1384,7 +1384,7 @@ entries:
     version: 1.2.2
   - apiVersion: v1
     appVersion: 1.2.1
-    created: "2026-12-17T08:52:31.479181745Z"
+    created: "2026-12-31T15:05:57.041710575Z"
     description: A Helm chart for installing PX-Backup with PX-Central on Kubernetes
       and Openshift
     digest: a9b0290cb08d6d3c39adf27ab07be9a17424493980c720223e3a656fa77917ba
@@ -1406,7 +1406,7 @@ entries:
     version: 1.2.1
   - apiVersion: v1
     appVersion: 1.2.0
-    created: "2026-12-17T08:52:31.478657869Z"
+    created: "2026-12-31T15:05:57.041171863Z"
     description: A Helm chart for installing PX-Backup with PX-Central on Kubernetes
       and Openshift
     digest: 7f42744f732e8d80793d06189b14f5ed8f7439706db99dd272d96d43a1fd65ab
@@ -1428,7 +1428,7 @@ entries:
     version: 1.2.0
   - apiVersion: v1
     appVersion: 1.1.1
-    created: "2026-12-17T08:52:31.478093119Z"
+    created: "2026-12-31T15:05:57.040636756Z"
     description: A Helm chart for installing PX-Backup with PX-Central on Kubernetes
       and Openshift
     digest: 73215fe714e1a3af6bdf958eb06791b90f878b363c85b3adf4c8cfe664a08202
@@ -1450,7 +1450,7 @@ entries:
     version: 1.1.6
   - apiVersion: v1
     appVersion: 1.1.0
-    created: "2026-12-17T08:52:31.477567761Z"
+    created: "2026-12-31T15:05:57.040072514Z"
     description: A Helm chart for installing PX-Backup with PX-Central on Kubernetes
       and Openshift
     digest: 6cc1c8df6ddd7e7e49f69db6791f1bdd6b39dc0943f60282fd9212872071103c
@@ -1472,7 +1472,7 @@ entries:
     version: 1.1.5
   - apiVersion: v1
     appVersion: 1.1.0
-    created: "2026-12-17T08:52:31.477029357Z"
+    created: "2026-12-31T15:05:57.039530194Z"
     description: A Helm chart for installing PX-Backup with PX-Central on Kubernetes
       and Openshift
     digest: 4115cfbf2e4e8158331bcec3d4404054c9648fb227f6947747f0122ad4f2418a
@@ -1494,7 +1494,7 @@ entries:
     version: 1.1.4
   - apiVersion: v1
     appVersion: 1.1.0-rc4
-    created: "2026-12-17T08:52:31.476485965Z"
+    created: "2026-12-31T15:05:57.038934054Z"
     description: A Helm chart for installing PX-Backup with PX-Central on Kubernetes
       and Openshift
     digest: 0121036cb537c93fff9281f05cf935345b5f769017b131b5e903cc4b8354c8ac
@@ -1516,7 +1516,7 @@ entries:
     version: 1.1.3
   - apiVersion: v1
     appVersion: 1.1.0-rc2
-    created: "2026-12-17T08:52:31.475823045Z"
+    created: "2026-12-31T15:05:57.038349006Z"
     description: A Helm chart for installing PX-Backup with PX-Central on Kubernetes
       and Openshift
     digest: 96f785bc9ad2c477068d39f351d5c078f080264104ccd6e7630eabae6d0a514c
@@ -1538,7 +1538,7 @@ entries:
     version: 1.1.2
   - apiVersion: v1
     appVersion: 1.1.0-rc2
-    created: "2026-12-17T08:52:31.474565541Z"
+    created: "2026-12-31T15:05:57.036701143Z"
     description: A Helm chart for installing PX-Backup with PX-Central on Kubernetes
       and Openshift
     digest: 7167db17211627d3d111441d01c8d71c57a1980c27145dc7c08ebb3ff9f7d548
@@ -1560,7 +1560,7 @@ entries:
     version: 1.1.1
   - apiVersion: v1
     appVersion: 1.1.0-rc1
-    created: "2026-12-17T08:52:31.474015719Z"
+    created: "2026-12-31T15:05:57.036126352Z"
     description: A Helm chart for installing PX-Backup with PX-Central on Kubernetes
       and Openshift
     digest: 1a2c71389dc08d58f51f66e3ebe44e63fe7410691ec92d642c0dcfaa57c17605
@@ -1582,7 +1582,7 @@ entries:
     version: 1.1.0
   - apiVersion: v1
     appVersion: 1.0.2
-    created: "2026-12-17T08:52:31.473489668Z"
+    created: "2026-12-31T15:05:57.035571595Z"
     description: A Helm chart for installing PX-Backup with PX-Central on Kubernetes
       and Openshift
     digest: fd9316e9719a924eb8aa2d6d947d90e162f602ef4b77e28ef070099fd1dfb1cf
@@ -1604,7 +1604,7 @@ entries:
     version: 1.0.2
   - apiVersion: v1
     appVersion: 1.0.2
-    created: "2026-12-17T08:52:31.472990334Z"
+    created: "2026-12-31T15:05:57.035093826Z"
     description: A Helm chart for installing PX-Backup with PX-Central on Kubernetes
       and Openshift
     digest: 0e96c406605816b9a70a0440710d4a82743d373c2b9da20696e6f3a1b1ef2698
@@ -1626,7 +1626,7 @@ entries:
     version: 1.0.1
   - apiVersion: v1
     appVersion: 1.0.2
-    created: "2026-12-17T08:52:31.472485317Z"
+    created: "2026-12-31T15:05:57.034575205Z"
     description: A Helm chart for installing PX-Backup with PX-Central on Kubernetes
       and Openshift
     digest: 2bb9b69ade7b648d46ca618f2f798ba0af346022b42ce540d3988b2c8a387226
@@ -1649,9 +1649,9 @@ entries:
   px-central:
   - apiVersion: v1
     appVersion: 3.3.0-staging
-    created: "2026-12-17T08:52:31.691525127Z"
+    created: "2026-12-31T15:05:57.257195069Z"
     description: A Helm chart for installing PX-Central on Kubernetes and Openshift
-    digest: dd5625c493a2d1754ef53a4133bf255e17800b1d6baaf933e7847b71d3e191f6
+    digest: 86a5fefca48b87cac5a7b866af434425e0f3a8251d2330c2dfc04f8744ac5eed
     home: https://portworx.com/
     icon: https://raw.githubusercontent.com/portworx/helm/master/doc/media/px-logo.png
     keywords:
@@ -1670,7 +1670,7 @@ entries:
     version: 3.3.0
   - apiVersion: v1
     appVersion: 3.2.2
-    created: "2026-12-17T08:52:31.689280888Z"
+    created: "2026-12-31T15:05:57.254719029Z"
     description: A Helm chart for installing PX-Central on Kubernetes and Openshift
     digest: 60560f7400c5f96eb779df74126ebec0fae054972cd90be179966c7650e08e29
     home: https://portworx.com/
@@ -1691,7 +1691,7 @@ entries:
     version: 3.2.2
   - apiVersion: v1
     appVersion: 3.2.1
-    created: "2026-12-17T08:52:31.686685087Z"
+    created: "2026-12-31T15:05:57.251692862Z"
     description: A Helm chart for installing PX-Central on Kubernetes and Openshift
     digest: dec68ad18b5fafac5b9f0fd90c631a2e1e25202fc6598905549e1f142e416426
     home: https://portworx.com/
@@ -1712,7 +1712,7 @@ entries:
     version: 3.2.1
   - apiVersion: v1
     appVersion: 3.2.0
-    created: "2026-12-17T08:52:31.683602015Z"
+    created: "2026-12-31T15:05:57.249301225Z"
     description: A Helm chart for installing PX-Central on Kubernetes and Openshift
     digest: 38dd16c660f56aad09fb5c5831701bfc0a46d2ed8e99ccd16148b14fbc7a7cb5
     home: https://portworx.com/
@@ -1733,7 +1733,7 @@ entries:
     version: 3.2.0
   - apiVersion: v1
     appVersion: 3.1.3
-    created: "2026-12-17T08:52:31.681335082Z"
+    created: "2026-12-31T15:05:57.247010809Z"
     description: A Helm chart for installing PX-Central on Kubernetes and Openshift
     digest: 13b4b56feab2e7237c36163bf8f9ba5cd4e7620987be3e2566a40da928c37956
     home: https://portworx.com/
@@ -1754,7 +1754,7 @@ entries:
     version: 3.1.3
   - apiVersion: v1
     appVersion: 3.1.2
-    created: "2026-12-17T08:52:31.675926279Z"
+    created: "2026-12-31T15:05:57.241504249Z"
     description: A Helm chart for installing PX-Central on Kubernetes and Openshift
     digest: aca9df5cd0199272fd556aa6cf68b70dfdd73eafd49f559c3766178e6ffa482b
     home: https://portworx.com/
@@ -1775,7 +1775,7 @@ entries:
     version: 3.1.2
   - apiVersion: v1
     appVersion: 3.1.1
-    created: "2026-12-17T08:52:31.670785338Z"
+    created: "2026-12-31T15:05:57.236354545Z"
     description: A Helm chart for installing PX-Central on Kubernetes and Openshift
     digest: be6d2313a870c69e15954196396821c0c2ddc0e7d3ebb478a9e2f9dfa04b1d79
     home: https://portworx.com/
@@ -1796,7 +1796,7 @@ entries:
     version: 3.1.1
   - apiVersion: v1
     appVersion: 3.1.0
-    created: "2026-12-17T08:52:31.665588326Z"
+    created: "2026-12-31T15:05:57.231046161Z"
     description: A Helm chart for installing PX-Central on Kubernetes and Openshift
     digest: 2e4dc47c7ad4a84b7a2bba15d9fa7a40da0d5c6e76a3b165bf1f65c3638b97d2
     home: https://portworx.com/
@@ -1817,7 +1817,7 @@ entries:
     version: 3.1.0
   - apiVersion: v1
     appVersion: 3.0.1
-    created: "2026-12-17T08:52:31.66040398Z"
+    created: "2026-12-31T15:05:57.225513699Z"
     description: A Helm chart for installing PX-Central on Kubernetes and Openshift
     digest: 0b726d87119f200491f086baa61f590febbc8e01751b602a666baef3502caeb2
     home: https://portworx.com/
@@ -1838,7 +1838,7 @@ entries:
     version: 3.0.1
   - apiVersion: v1
     appVersion: 3.0.0
-    created: "2026-12-17T08:52:31.655321885Z"
+    created: "2026-12-31T15:05:57.220196399Z"
     description: A Helm chart for installing PX-Central on Kubernetes and Openshift
     digest: 13f3d42199b5931181576ab59aafa2704b86d63be368349ef9882e0b5638461e
     home: https://portworx.com/
@@ -1859,7 +1859,7 @@ entries:
     version: 3.0.0
   - apiVersion: v1
     appVersion: 2.11.1
-    created: "2026-12-17T08:52:31.522197259Z"
+    created: "2026-12-31T15:05:57.085341674Z"
     description: A Helm chart for installing PX-Central on Kubernetes and Openshift
     digest: b45f1fa900f293b246a44912b4b904c34268f6dc66d533687f5522eac224cafe
     home: https://portworx.com/
@@ -1880,7 +1880,7 @@ entries:
     version: 2.11.1
   - apiVersion: v1
     appVersion: 2.11.0
-    created: "2026-12-17T08:52:31.517198753Z"
+    created: "2026-12-31T15:05:57.080304666Z"
     description: A Helm chart for installing PX-Central on Kubernetes and Openshift
     digest: 355c2cc8c9d32a862b0c4bf2902d423a8f2e31f677c6842e994ce6a1cfed1349
     home: https://portworx.com/
@@ -1901,7 +1901,7 @@ entries:
     version: 2.11.0
   - apiVersion: v1
     appVersion: 2.10.2
-    created: "2026-12-17T08:52:31.512298853Z"
+    created: "2026-12-31T15:05:57.075373716Z"
     description: A Helm chart for installing PX-Central on Kubernetes and Openshift
     digest: 656f975e7ec39bfc5a274c27be1b037161af913c9749621825b9e294b115bf8c
     home: https://portworx.com/
@@ -1922,7 +1922,7 @@ entries:
     version: 2.10.2
   - apiVersion: v1
     appVersion: 2.10.1
-    created: "2026-12-17T08:52:31.507384418Z"
+    created: "2026-12-31T15:05:57.070303719Z"
     description: A Helm chart for installing PX-Central on Kubernetes and Openshift
     digest: 8d682256275a62ebd1b1f46a24fe6f7969d9d6ebedfa15c3285e5775f2753f90
     home: https://portworx.com/
@@ -1943,7 +1943,7 @@ entries:
     version: 2.10.1
   - apiVersion: v1
     appVersion: 2.10.0
-    created: "2026-12-17T08:52:31.502370554Z"
+    created: "2026-12-31T15:05:57.065207925Z"
     description: A Helm chart for installing PX-Central on Kubernetes and Openshift
     digest: 67b6e8d5d306d991d4d26b0ef9070dc91f4691770738f0947855cf05a63fa67f
     home: https://portworx.com/
@@ -1964,7 +1964,7 @@ entries:
     version: 2.10.0
   - apiVersion: v1
     appVersion: 2.9.1
-    created: "2026-12-17T08:52:31.650095961Z"
+    created: "2026-12-31T15:05:57.214840428Z"
     description: A Helm chart for installing PX-Central on Kubernetes and Openshift
     digest: 8fdd400d0d84aba1f85085ed00abe940a6f9cb70bb5c2ea8b56153a149270d0d
     home: https://portworx.com/
@@ -1985,7 +1985,7 @@ entries:
     version: 2.9.1
   - apiVersion: v1
     appVersion: 2.9.0
-    created: "2026-12-17T08:52:31.645183204Z"
+    created: "2026-12-31T15:05:57.209961324Z"
     description: A Helm chart for installing PX-Central on Kubernetes and Openshift
     digest: 54149c33b459f0c04cab628564a8fac7e55a62193dbbc27f49b9b15fba028c3e
     home: https://portworx.com/
@@ -2006,7 +2006,7 @@ entries:
     version: 2.9.0
   - apiVersion: v1
     appVersion: 2.8.4
-    created: "2026-12-17T08:52:31.640270545Z"
+    created: "2026-12-31T15:05:57.205067569Z"
     description: A Helm chart for installing PX-Central on Kubernetes and Openshift
     digest: 1bed0e012644fe7a88032760fc5bfa43baaa40256d274f16af4d7842b7c6e1a9
     home: https://portworx.com/
@@ -2027,7 +2027,7 @@ entries:
     version: 2.8.4
   - apiVersion: v1
     appVersion: 2.8.3
-    created: "2026-12-17T08:52:31.635490138Z"
+    created: "2026-12-31T15:05:57.200160153Z"
     description: A Helm chart for installing PX-Central on Kubernetes and Openshift
     digest: da19b5d176bc83fd649b2239bdb0e115a8cebd1facadca4a039b75f5be77cb9b
     home: https://portworx.com/
@@ -2048,7 +2048,7 @@ entries:
     version: 2.8.3
   - apiVersion: v1
     appVersion: 2.8.2
-    created: "2026-12-17T08:52:31.630577005Z"
+    created: "2026-12-31T15:05:57.195290865Z"
     description: A Helm chart for installing PX-Central on Kubernetes and Openshift
     digest: 5b78a5947dbace22ff43252da7e7124455e35b80f263cacc559227be9c2beb47
     home: https://portworx.com/
@@ -2069,7 +2069,7 @@ entries:
     version: 2.8.2
   - apiVersion: v1
     appVersion: 2.8.1
-    created: "2026-12-17T08:52:31.625854923Z"
+    created: "2026-12-31T15:05:57.190524407Z"
     description: A Helm chart for installing PX-Central on Kubernetes and Openshift
     digest: 1f36737794cd7a47154883a51ffc89ce0772b922f6e85b5840300dc09420003f
     home: https://portworx.com/
@@ -2090,7 +2090,7 @@ entries:
     version: 2.8.1
   - apiVersion: v1
     appVersion: 2.8.0
-    created: "2026-12-17T08:52:31.620495194Z"
+    created: "2026-12-31T15:05:57.185866541Z"
     description: A Helm chart for installing PX-Central on Kubernetes and Openshift
     digest: f25bb88dc2eebdd3ce29288f96b9b57b34d46d06dcd4a97ed9784cf086380998
     home: https://portworx.com/
@@ -2111,7 +2111,7 @@ entries:
     version: 2.8.0
   - apiVersion: v1
     appVersion: 2.7.4
-    created: "2026-12-17T08:52:31.615286828Z"
+    created: "2026-12-31T15:05:57.180919311Z"
     description: A Helm chart for installing PX-Central on Kubernetes and Openshift
     digest: 400847b924699668cfdb2c11f27af52b6272dd29d006692d7415582e41b18ebe
     home: https://portworx.com/
@@ -2132,7 +2132,7 @@ entries:
     version: 2.7.4
   - apiVersion: v1
     appVersion: 2.7.3
-    created: "2026-12-17T08:52:31.611219541Z"
+    created: "2026-12-31T15:05:57.176001909Z"
     description: A Helm chart for installing PX-Central on Kubernetes and Openshift
     digest: eaa287204c00aa1f59a5ef3bd40d0b32a3197147dea79a2cb041bd106d7dbc1a
     home: https://portworx.com/
@@ -2153,7 +2153,7 @@ entries:
     version: 2.7.3
   - apiVersion: v1
     appVersion: 2.7.2
-    created: "2026-12-17T08:52:31.60664584Z"
+    created: "2026-12-31T15:05:57.171262416Z"
     description: A Helm chart for installing PX-Central on Kubernetes and Openshift
     digest: 881a960859a68bb65ca78246160f58b028152fb92cca0ce48cd5e43a00b200c7
     home: https://portworx.com/
@@ -2174,7 +2174,7 @@ entries:
     version: 2.7.2
   - apiVersion: v1
     appVersion: 2.7.1
-    created: "2026-12-17T08:52:31.601984757Z"
+    created: "2026-12-31T15:05:57.166580773Z"
     description: A Helm chart for installing PX-Central on Kubernetes and Openshift
     digest: 648be2c10a1d748a2f100c854837b673af208047be686a28b95c6dfac63b1710
     home: https://portworx.com/
@@ -2195,7 +2195,7 @@ entries:
     version: 2.7.1
   - apiVersion: v1
     appVersion: 2.7.0
-    created: "2026-12-17T08:52:31.597313112Z"
+    created: "2026-12-31T15:05:57.16209302Z"
     description: A Helm chart for installing PX-Central on Kubernetes and Openshift
     digest: 295a652338c35a57905d3b7eea7f156d8f7a88924cc3b1a2cea84402d35369ac
     home: https://portworx.com/
@@ -2216,7 +2216,7 @@ entries:
     version: 2.7.0
   - apiVersion: v1
     appVersion: 2.6.1
-    created: "2026-12-17T08:52:31.592697996Z"
+    created: "2026-12-31T15:05:57.157388896Z"
     description: A Helm chart for installing PX-Central on Kubernetes and Openshift
     digest: f32abdd809415d793b92123c134f13d4c14141f5bd740dbe103368b3c6b9691b
     home: https://portworx.com/
@@ -2237,7 +2237,7 @@ entries:
     version: 2.6.1
   - apiVersion: v1
     appVersion: 2.6.0
-    created: "2026-12-17T08:52:31.588336967Z"
+    created: "2026-12-31T15:05:57.152380375Z"
     description: A Helm chart for installing PX-Central on Kubernetes and Openshift
     digest: fec02bc7e95a933c218a63f792423b3cfa8fe39c23da75596b39c88f30a1bcbe
     home: https://portworx.com/
@@ -2258,7 +2258,7 @@ entries:
     version: 2.6.0
   - apiVersion: v1
     appVersion: 2.5.1
-    created: "2026-12-17T08:52:31.583863311Z"
+    created: "2026-12-31T15:05:57.147561059Z"
     description: A Helm chart for installing PX-Central on Kubernetes and Openshift
     digest: 35e04e7436dad4c6cebcfa5e4d35eaac8b5a20fd127338d0e99c7ed88271d85c
     home: https://portworx.com/
@@ -2279,7 +2279,7 @@ entries:
     version: 2.5.1
   - apiVersion: v1
     appVersion: 2.5.0
-    created: "2026-12-17T08:52:31.579487057Z"
+    created: "2026-12-31T15:05:57.143591839Z"
     description: A Helm chart for installing PX-Central on Kubernetes and Openshift
     digest: 6c36eb1e0fe29908738d6cc5284cb7b6122549ca7ffa003f0fd21733be4733be
     home: https://portworx.com/
@@ -2300,7 +2300,7 @@ entries:
     version: 2.5.0
   - apiVersion: v1
     appVersion: 2.4.3
-    created: "2026-12-17T08:52:31.575084487Z"
+    created: "2026-12-31T15:05:57.138865471Z"
     description: A Helm chart for installing PX-Central on Kubernetes and Openshift
     digest: 2ca15224d4c0118e3dd2c0c2c4a863ee0e6a47dfedcb7feb6e942521ed99b171
     home: https://portworx.com/
@@ -2321,7 +2321,7 @@ entries:
     version: 2.4.3
   - apiVersion: v1
     appVersion: 2.4.2
-    created: "2026-12-17T08:52:31.570725842Z"
+    created: "2026-12-31T15:05:57.133869083Z"
     description: A Helm chart for installing PX-Central on Kubernetes and Openshift
     digest: 645700605aa6cdfdebe24e1288a96b2bfb9f4e9d2525866dacddc11eb7847900
     home: https://portworx.com/
@@ -2342,7 +2342,7 @@ entries:
     version: 2.4.2
   - apiVersion: v1
     appVersion: 2.4.1
-    created: "2026-12-17T08:52:31.566489436Z"
+    created: "2026-12-31T15:05:57.128916181Z"
     description: A Helm chart for installing PX-Central on Kubernetes and Openshift
     digest: 352b6de244486cef54fb2e88fee4671cf9b0d7c6a425862f2813d1ff921f1b22
     home: https://portworx.com/
@@ -2363,7 +2363,7 @@ entries:
     version: 2.4.1
   - apiVersion: v1
     appVersion: 2.4.0
-    created: "2026-12-17T08:52:31.562181948Z"
+    created: "2026-12-31T15:05:57.125151346Z"
     description: A Helm chart for installing PX-Central on Kubernetes and Openshift
     digest: f034a271280a530c9d236d79f892a686ee961d95d865fdad84c765184923f92a
     home: https://portworx.com/
@@ -2384,7 +2384,7 @@ entries:
     version: 2.4.0
   - apiVersion: v1
     appVersion: 2.3.3
-    created: "2026-12-17T08:52:31.5579347Z"
+    created: "2026-12-31T15:05:57.120682734Z"
     description: A Helm chart for installing PX-Central on Kubernetes and Openshift
     digest: 4b2f2dbcd15878e63cb50b21208e8a00317af2566f1b112e11e191fd88183caf
     home: https://portworx.com/
@@ -2405,7 +2405,7 @@ entries:
     version: 2.3.3
   - apiVersion: v1
     appVersion: 2.3.2
-    created: "2026-12-17T08:52:31.553427405Z"
+    created: "2026-12-31T15:05:57.116110593Z"
     description: A Helm chart for installing PX-Central on Kubernetes and Openshift
     digest: 07969717a7e2ffd0a85080d1a782d2fbbf2a77b101e4e1e1e48a27c2c1b4a1cf
     home: https://portworx.com/
@@ -2426,7 +2426,7 @@ entries:
     version: 2.3.2
   - apiVersion: v1
     appVersion: 2.3.1
-    created: "2026-12-17T08:52:31.549009423Z"
+    created: "2026-12-31T15:05:57.111639003Z"
     description: A Helm chart for installing PX-Central on Kubernetes and Openshift
     digest: bffae73f9f96a3d775084644639b6ec858633a9b377082326756577ca305b2d7
     home: https://portworx.com/
@@ -2447,7 +2447,7 @@ entries:
     version: 2.3.1
   - apiVersion: v1
     appVersion: 2.3.0
-    created: "2026-12-17T08:52:31.544358112Z"
+    created: "2026-12-31T15:05:57.107210254Z"
     description: A Helm chart for installing PX-Central on Kubernetes and Openshift
     digest: 849f16762e8c9684d91b9541033c38121f9230975c4f46819e260cbff4ff5212
     home: https://portworx.com/
@@ -2468,7 +2468,7 @@ entries:
     version: 2.3.0
   - apiVersion: v1
     appVersion: 2.2.3
-    created: "2026-12-17T08:52:31.539897031Z"
+    created: "2026-12-31T15:05:57.102799858Z"
     description: A Helm chart for installing PX-Central on Kubernetes and Openshift
     digest: 9656fdd92ce4f80ffcaf9e85eaa590c0151f2282da6a536f9722fcb315a993e2
     home: https://portworx.com/
@@ -2489,7 +2489,7 @@ entries:
     version: 2.2.3
   - apiVersion: v1
     appVersion: 2.2.2
-    created: "2026-12-17T08:52:31.535149825Z"
+    created: "2026-12-31T15:05:57.098540294Z"
     description: A Helm chart for installing PX-Central on Kubernetes and Openshift
     digest: c4760d4aa90b2f23dff0054c6a57c423f03bdf1e3685c7701025579de77f2d60
     home: https://portworx.com/
@@ -2510,7 +2510,7 @@ entries:
     version: 2.2.2
   - apiVersion: v1
     appVersion: 2.2.1
-    created: "2026-12-17T08:52:31.530185039Z"
+    created: "2026-12-31T15:05:57.09407402Z"
     description: A Helm chart for installing PX-Central on Kubernetes and Openshift
     digest: defa0a5d415b35c5f01ebf4ed99aa45a7e3f7ec08c417c415f12dc8bc05ae3a8
     home: https://portworx.com/
@@ -2531,7 +2531,7 @@ entries:
     version: 2.2.1
   - apiVersion: v1
     appVersion: 2.2.0
-    created: "2026-12-17T08:52:31.526184298Z"
+    created: "2026-12-31T15:05:57.089795244Z"
     description: A Helm chart for installing PX-Central on Kubernetes and Openshift
     digest: d22206f8b66527c3bf699aab9c3227a5f40065fcb7134207a18813035a1766c2
     home: https://portworx.com/
@@ -2552,7 +2552,7 @@ entries:
     version: 2.2.0
   - apiVersion: v1
     appVersion: 2.1.2
-    created: "2026-12-17T08:52:31.497046497Z"
+    created: "2026-12-31T15:05:57.059436289Z"
     description: A Helm chart for installing PX-Central on Kubernetes and Openshift
     digest: 8b45b7ef443c2b02dc41b88b70877f7d83d8180621bf1f708fbbebd8a0dad3bd
     home: https://portworx.com/
@@ -2573,7 +2573,7 @@ entries:
     version: 2.1.2
   - apiVersion: v1
     appVersion: 2.1.1
-    created: "2026-12-17T08:52:31.492036031Z"
+    created: "2026-12-31T15:05:57.054380091Z"
     description: A Helm chart for installing PX-Central on Kubernetes and Openshift
     digest: ab68db760b922dfeb49448ab8a5393104d02d92134b2007ffc37932b12dadb5c
     home: https://portworx.com/
@@ -2594,7 +2594,7 @@ entries:
     version: 2.1.1
   - apiVersion: v1
     appVersion: 2.0.1
-    created: "2026-12-17T08:52:31.489154455Z"
+    created: "2026-12-31T15:05:57.051090705Z"
     description: A Helm chart for installing PX-Central on Kubernetes and Openshift
     digest: f719f6251797b14ffad588f8db5648cd9f515e0bf855c487804f4a731f26f8cb
     home: https://portworx.com/
@@ -2615,7 +2615,7 @@ entries:
     version: 2.0.1
   - apiVersion: v1
     appVersion: 2.0.0
-    created: "2026-12-17T08:52:31.485281157Z"
+    created: "2026-12-31T15:05:57.047595258Z"
     description: A Helm chart for installing PX-Central on Kubernetes and Openshift
     digest: 58adcc335f387a3090cd55316ca7f2f4ebedaeea1375764d1bf18582551d4d96
     home: https://portworx.com/
@@ -2637,7 +2637,7 @@ entries:
   px-license-server:
   - apiVersion: v1
     appVersion: 1.0.0
-    created: "2026-12-17T08:52:31.692694296Z"
+    created: "2026-12-31T15:05:57.258370207Z"
     description: A Helm chart for install and configure PX-License-Server on Kubernetes
       and Openshift
     digest: 70a52d0e5a59dfcbdabba7dda742d748d42937aecb4cdd8f603738cbbfb2c8a4
@@ -2654,7 +2654,7 @@ entries:
     version: 1.2.1
   - apiVersion: v1
     appVersion: 1.0.0
-    created: "2026-12-17T08:52:31.692472566Z"
+    created: "2026-12-31T15:05:57.258155969Z"
     description: A Helm chart for install and configure PX-License-Server on Kubernetes
       and Openshift
     digest: 5ee27e632cc313ab281a50c2deebbd8713657d19e0b394ea97ae4fdee76f4f09
@@ -2671,7 +2671,7 @@ entries:
     version: 1.2.0
   - apiVersion: v1
     appVersion: 1.0.0
-    created: "2026-12-17T08:52:31.692219904Z"
+    created: "2026-12-31T15:05:57.257935262Z"
     description: A Helm chart for install and configure PX-License-Server on Kubernetes
       and Openshift
     digest: 55f496792430763626acecb5082eaff7c5276879a0f527ae993635ad8ac90640
@@ -2688,7 +2688,7 @@ entries:
     version: 1.1.0
   - apiVersion: v1
     appVersion: 1.0.1
-    created: "2026-12-17T08:52:31.691999121Z"
+    created: "2026-12-31T15:05:57.257706914Z"
     description: A Helm chart for install and configure PX-License-Server on Kubernetes
       and Openshift
     digest: 6673a056155f5329ef7c8cf2c4436668af4b023d234d004448e1db8a2696e1f1
@@ -2705,7 +2705,7 @@ entries:
     version: 1.0.1
   - apiVersion: v1
     appVersion: 1.0.0
-    created: "2026-12-17T08:52:31.691773385Z"
+    created: "2026-12-31T15:05:57.257459035Z"
     description: A Helm chart for install and configure PX-License-Server on Kubernetes
       and Openshift
     digest: bb595272c93ef8071e8bc606a3cf8bdb5d7099646d4f8066748f9bd57ac76af1
@@ -2723,7 +2723,7 @@ entries:
   px-monitor:
   - apiVersion: v1
     appVersion: 1.2.1
-    created: "2026-12-17T08:52:31.702678464Z"
+    created: "2026-12-31T15:05:57.267336841Z"
     description: A Helm chart for install and configure PX-Monitor on Kubernetes and
       Openshift
     digest: 9ecba7fb39e84dbdf274784b509780465bda9b0b0c0574b7e729f5575a4a4a1e
@@ -2743,7 +2743,7 @@ entries:
     version: 1.2.1
   - apiVersion: v1
     appVersion: 1.2.0
-    created: "2026-12-17T08:52:31.699907027Z"
+    created: "2026-12-31T15:05:57.265331114Z"
     description: A Helm chart for install and configure PX-Monitor on Kubernetes and
       Openshift
     digest: ed29de40a6aedebd2df7cce93084cf008b565d72cc36bcaf92c33048a920fade
@@ -2763,7 +2763,7 @@ entries:
     version: 1.2.0
   - apiVersion: v1
     appVersion: 1.1.1
-    created: "2026-12-17T08:52:31.697012864Z"
+    created: "2026-12-31T15:05:57.262758905Z"
     description: A Helm chart for install and configure PX-Monitor on Kubernetes and
       Openshift
     digest: 66e6d465883dc5be2b6413cb09809aa48cc898400c5e149cf8ead44ed84ec504
@@ -2783,7 +2783,7 @@ entries:
     version: 1.1.1
   - apiVersion: v1
     appVersion: 1.1.0
-    created: "2026-12-17T08:52:31.694677757Z"
+    created: "2026-12-31T15:05:57.260296915Z"
     description: A Helm chart for install and configure PX-Monitor on Kubernetes and
       Openshift
     digest: 079c699ed5fcba8f9214bde2b9f7b641883bac7cb57d3075a796583a10a2f9ed
@@ -2804,7 +2804,7 @@ entries:
   px-observability-ui:
   - apiVersion: v2
     appVersion: 1.0.0-ea
-    created: "2026-12-17T08:52:31.703151914Z"
+    created: "2026-12-31T15:05:57.267802817Z"
     description: An in-cluster observability, manageability and supportability UI
       for your Portworx Cluster.
     digest: 794261ccb6f01a7c377ea889c0f83954f9e1cd511219890de6361b8e0319ca03
@@ -2817,4 +2817,4 @@ entries:
     urls:
     - https://raw.githubusercontent.com/portworx/helm/PB-20486-prometheus-cve-bump-3.3.0-staging/stable/px-observability-ui-1.0.0-ea.tgz
     version: 1.0.0-ea
-generated: "2026-12-17T08:52:31.316762705Z"
+generated: "2026-12-31T15:05:56.879574613Z"
